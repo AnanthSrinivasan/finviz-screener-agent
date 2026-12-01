@@ -58,7 +58,7 @@
       "archived_date": "2026-04-24",
       "demote_reason": "stale \u2014 none in 5d",
       "demoted_from_entry_ready_date": "2026-07-10",
-      "last_seen_in_screener": "2026-11-28",
+      "last_seen_in_screener": "2026-12-01",
       "last_momentum_fire_date": "2026-11-17"
     },
     {
@@ -148,7 +148,7 @@
       "entry_ready_date": "2026-04-23",
       "archive_reason": "entered_position",
       "archived_date": "2026-04-24",
-      "last_seen_in_screener": "2026-11-28",
+      "last_seen_in_screener": "2026-12-01",
       "demote_reason": "cal-cap: mult 3.3 > warn 3.0",
       "demoted_from_entry_ready_date": "2026-07-10"
     },
@@ -529,7 +529,7 @@
       "reactivated_date": "2026-04-24",
       "focus_promoted_date": "2026-04-24",
       "entry_ready_date": null,
-      "last_seen_in_screener": "2026-11-28",
+      "last_seen_in_screener": "2026-12-01",
       "demoted_from_entry_ready_date": "2026-05-29",
       "demote_reason": "stale_cold \u2014 not in screener since 2026-08-03"
     },
@@ -1240,7 +1240,7 @@
       "source": "screener_auto",
       "archive_reason": "age_out",
       "archived_date": "2026-04-29",
-      "last_seen_in_screener": "2026-11-28"
+      "last_seen_in_screener": "2026-12-01"
     },
     {
       "ticker": "WT",
@@ -1856,7 +1856,7 @@
       "archived_date": "2026-09-03",
       "focus_promoted_date": "2026-08-11",
       "reactivated_date": "2026-08-11",
-      "last_seen_in_screener": "2026-11-28",
+      "last_seen_in_screener": "2026-12-01",
       "demote_reason": "stale_cold \u2014 not in screener since 2026-08-13"
     },
     {
@@ -2226,7 +2226,7 @@
       "source": "momentum_leader_auto",
       "focus_promoted_date": "2026-04-28",
       "entry_ready_date": null,
-      "last_seen_in_screener": "2026-11-28",
+      "last_seen_in_screener": "2026-12-01",
       "demoted_from_entry_ready_date": "2026-10-23",
       "demote_reason": "entry-ready cap \u2014 outranked",
       "last_momentum_fire_date": "2026-11-10",
@@ -2419,7 +2419,7 @@
       "status": "watching",
       "priority": "focus",
       "source": "hidden_growth_auto",
-      "last_seen_in_screener": "2026-11-28",
+      "last_seen_in_screener": "2026-12-01",
       "archive_reason": null,
       "archived_date": "2026-08-14",
       "focus_promoted_date": "2026-11-05",
@@ -2637,13 +2637,13 @@
       "status": "watching",
       "priority": "momentum",
       "source": "momentum_leader_auto",
-      "last_seen_in_screener": "2026-11-03",
+      "last_seen_in_screener": "2026-12-01",
       "focus_promoted_date": "2026-06-26",
       "archive_reason": null,
       "archived_date": "2026-08-27",
       "demote_reason": "stale_cold \u2014 not in screener since 2026-08-05",
       "reactivated_date": "2026-10-06",
-      "last_momentum_fire_date": "2026-11-03",
+      "last_momentum_fire_date": "2026-12-01",
       "prev_source": "breakout_auto",
       "prev_priority": "watching",
       "momentum_promoted_date": "2026-10-06"
@@ -2695,7 +2695,7 @@
       "source": "hidden_growth_auto",
       "focus_promoted_date": "2026-10-16",
       "entry_ready_date": null,
-      "last_seen_in_screener": "2026-11-28",
+      "last_seen_in_screener": "2026-12-01",
       "demoted_from_entry_ready_date": "2026-11-19",
       "demote_reason": "no longer meets Ready-to-Enter criteria",
       "archive_reason": "entered_position",
@@ -2728,7 +2728,7 @@
       "status": "archived",
       "priority": "archived",
       "source": "hidden_growth_auto",
-      "last_seen_in_screener": "2026-11-20",
+      "last_seen_in_screener": "2026-12-01",
       "archive_reason": "age_out",
       "archived_date": "2026-08-14"
     },
@@ -3321,7 +3321,7 @@
       "priority": "momentum",
       "source": "momentum_leader_auto",
       "focus_promoted_date": "2026-11-04",
-      "last_seen_in_screener": "2026-11-20",
+      "last_seen_in_screener": "2026-12-01",
       "entry_ready_date": null,
       "demoted_from_entry_ready_date": "2026-10-09",
       "demote_reason": "stale_cold \u2014 not in screener since 2026-10-13",
@@ -3795,7 +3795,7 @@
       "status": "archived",
       "priority": "archived",
       "source": "hidden_growth_auto",
-      "last_seen_in_screener": "2026-11-27",
+      "last_seen_in_screener": "2026-12-01",
       "archive_reason": "age_out",
       "archived_date": "2026-08-14"
     },
@@ -4029,7 +4029,7 @@
       "priority": "archived",
       "source": "breakout_auto",
       "focus_promoted_date": "2026-05-30",
-      "last_seen_in_screener": "2026-11-27",
+      "last_seen_in_screener": "2026-12-01",
       "archive_reason": "age_out",
       "archived_date": "2026-08-14",
       "demote_reason": "stale_cold \u2014 not in screener since 2026-05-31"
@@ -4163,16 +4163,16 @@
       "stop": null,
       "thesis": "Hidden Growth fundamental accumulation",
       "added": "2026-06-03",
-      "status": "watching",
-      "priority": "focus",
+      "status": "archived",
+      "priority": "archived",
       "source": "hidden_growth_auto",
       "focus_promoted_date": "2026-11-06",
       "last_seen_in_screener": "2026-11-10",
       "entry_ready_date": null,
       "demoted_from_entry_ready_date": "2026-11-07",
-      "demote_reason": "entry-ready cap \u2014 outranked",
-      "archive_reason": null,
-      "archived_date": "2026-11-06",
+      "demote_reason": "stale_cold \u2014 not in screener since 2026-11-10",
+      "archive_reason": "age_out",
+      "archived_date": "2026-12-01",
       "reactivated_date": "2026-11-06"
     },
     {
@@ -4980,7 +4980,7 @@
       "status": "archived",
       "priority": "archived",
       "source": "momentum_leader_auto",
-      "last_seen_in_screener": "2026-11-28",
+      "last_seen_in_screener": "2026-12-01",
       "focus_promoted_date": "2026-08-25",
       "entry_ready_date": null,
       "demoted_from_entry_ready_date": "2026-09-04",
@@ -5019,7 +5019,7 @@
       "status": "watching",
       "priority": "momentum",
       "source": "momentum_leader_auto",
-      "last_seen_in_screener": "2026-11-14",
+      "last_seen_in_screener": "2026-12-01",
       "focus_promoted_date": "2026-06-18",
       "entry_ready_date": null,
       "demoted_from_entry_ready_date": "2026-09-15",
@@ -5655,13 +5655,13 @@
       "thesis": "Hidden Growth fundamental accumulation",
       "added": "2026-06-18",
       "status": "watching",
-      "priority": "entry-ready",
+      "priority": "focus",
       "source": "hidden_growth_auto",
       "focus_promoted_date": "2026-10-16",
-      "last_seen_in_screener": "2026-11-28",
-      "entry_ready_date": "2026-11-28",
-      "demoted_from_entry_ready_date": "2026-10-27",
-      "demote_reason": "entry-ready cap \u2014 outranked",
+      "last_seen_in_screener": "2026-12-01",
+      "entry_ready_date": null,
+      "demoted_from_entry_ready_date": "2026-12-01",
+      "demote_reason": "no longer meets Ready-to-Enter criteria",
       "archive_reason": null,
       "archived_date": "2026-10-16",
       "reactivated_date": "2026-10-16"
@@ -5968,7 +5968,7 @@
       "priority": "momentum",
       "focus_promoted_date": "2026-10-28",
       "source": "momentum_leader_auto",
-      "last_seen_in_screener": "2026-11-28",
+      "last_seen_in_screener": "2026-12-01",
       "entry_ready_date": null,
       "demoted_from_entry_ready_date": "2026-09-23",
       "demote_reason": "stale_cold \u2014 not in screener since 2026-09-23",
@@ -6821,7 +6821,7 @@
       "priority": "focus",
       "focus_promoted_date": "2026-09-18",
       "source": "rs_leader_auto",
-      "last_seen_in_screener": "2026-11-14",
+      "last_seen_in_screener": "2026-12-01",
       "archive_reason": null,
       "archived_date": "2026-09-08",
       "demote_reason": "entry-ready cap \u2014 outranked",
@@ -6929,7 +6929,7 @@
       "focus_promoted_date": "2026-11-06",
       "source": "rs_leader_auto",
       "entry_ready_date": null,
-      "last_seen_in_screener": "2026-11-28",
+      "last_seen_in_screener": "2026-12-01",
       "demoted_from_entry_ready_date": "2026-07-21",
       "demote_reason": "stale_cold \u2014 not in screener since 2026-08-07",
       "archive_reason": null,
@@ -7690,7 +7690,7 @@
       "status": "archived",
       "priority": "archived",
       "source": "hidden_growth_auto",
-      "last_seen_in_screener": "2026-11-27",
+      "last_seen_in_screener": "2026-12-01",
       "archive_reason": "age_out",
       "archived_date": "2026-11-24",
       "reactivated_date": "2026-11-21"
@@ -7723,7 +7723,7 @@
       "priority": "focus",
       "source": "breakout_auto",
       "focus_promoted_date": "2026-08-04",
-      "last_seen_in_screener": "2026-11-19",
+      "last_seen_in_screener": "2026-12-01",
       "entry_ready_date": null,
       "demoted_from_entry_ready_date": "2026-11-18",
       "demote_reason": "no longer meets Ready-to-Enter criteria"
@@ -8033,11 +8033,11 @@
       "thesis": "Energy | Q=111 | VCP | ATR 3.1%",
       "added": "2026-08-07",
       "status": "watching",
-      "priority": "focus",
+      "priority": "entry-ready",
       "source": "screener_auto",
       "focus_promoted_date": "2026-11-17",
-      "last_seen_in_screener": "2026-11-28",
-      "entry_ready_date": null,
+      "last_seen_in_screener": "2026-12-01",
+      "entry_ready_date": "2026-12-01",
       "demoted_from_entry_ready_date": "2026-11-28",
       "demote_reason": "no longer meets Ready-to-Enter criteria",
       "archive_reason": null,
@@ -8054,7 +8054,7 @@
       "status": "archived",
       "priority": "archived",
       "source": "hidden_growth_auto",
-      "last_seen_in_screener": "2026-11-28",
+      "last_seen_in_screener": "2026-12-01",
       "focus_promoted_date": "2026-11-06",
       "archive_reason": "entered_position",
       "archived_date": "2026-11-28",
@@ -8071,16 +8071,16 @@
       "thesis": "Hidden Growth fundamental accumulation",
       "added": "2026-08-07",
       "status": "watching",
-      "priority": "entry-ready",
+      "priority": "focus",
       "source": "hidden_growth_auto",
       "focus_promoted_date": "2026-11-10",
-      "last_seen_in_screener": "2026-11-28",
+      "last_seen_in_screener": "2026-12-01",
       "archive_reason": null,
       "archived_date": "2026-11-06",
-      "demote_reason": "entry-ready cap \u2014 outranked",
+      "demote_reason": "no longer meets Ready-to-Enter criteria",
       "reactivated_date": "2026-11-10",
-      "entry_ready_date": "2026-11-28",
-      "demoted_from_entry_ready_date": "2026-11-18"
+      "entry_ready_date": null,
+      "demoted_from_entry_ready_date": "2026-12-01"
     },
     {
       "ticker": "IVZ",
@@ -8559,11 +8559,11 @@
       "thesis": "Hidden Growth fundamental accumulation",
       "added": "2026-08-13",
       "status": "watching",
-      "priority": "focus",
+      "priority": "entry-ready",
       "source": "hidden_growth_auto",
       "focus_promoted_date": "2026-11-24",
-      "last_seen_in_screener": "2026-11-27",
-      "entry_ready_date": null,
+      "last_seen_in_screener": "2026-12-01",
+      "entry_ready_date": "2026-12-01",
       "demoted_from_entry_ready_date": "2026-11-28",
       "demote_reason": "entry-ready cap \u2014 outranked",
       "archive_reason": null,
@@ -9040,7 +9040,7 @@
       "priority": "archived",
       "source": "hidden_growth_auto",
       "focus_promoted_date": "2026-08-21",
-      "last_seen_in_screener": "2026-11-28",
+      "last_seen_in_screener": "2026-12-01",
       "archive_reason": "age_out",
       "archived_date": "2026-09-18",
       "demote_reason": "stale_cold \u2014 not in screener since 2026-08-29"
@@ -9248,7 +9248,7 @@
       "priority": "momentum",
       "source": "momentum_leader_auto",
       "last_momentum_fire_date": "2026-08-28",
-      "last_seen_in_screener": "2026-11-28"
+      "last_seen_in_screener": "2026-12-01"
     },
     {
       "ticker": "TNK",
@@ -9574,8 +9574,8 @@
       "status": "watching",
       "priority": "momentum",
       "source": "momentum_leader_auto",
-      "last_momentum_fire_date": "2026-11-28",
-      "last_seen_in_screener": "2026-11-28"
+      "last_momentum_fire_date": "2026-12-01",
+      "last_seen_in_screener": "2026-12-01"
     },
     {
       "ticker": "CIB",
@@ -9926,7 +9926,7 @@
       "priority": "momentum",
       "source": "momentum_leader_auto",
       "last_momentum_fire_date": "2026-09-22",
-      "last_seen_in_screener": "2026-11-28"
+      "last_seen_in_screener": "2026-12-01"
     },
     {
       "ticker": "FEIM",
@@ -10309,7 +10309,7 @@
       "priority": "archived",
       "focus_promoted_date": "2026-10-10",
       "source": "htf_base_reclaim_auto",
-      "last_seen_in_screener": "2026-10-10",
+      "last_seen_in_screener": "2026-12-01",
       "archive_reason": "age_out",
       "archived_date": "2026-10-30",
       "demote_reason": "stale_cold \u2014 not in screener since 2026-10-10"
@@ -10636,10 +10636,10 @@
       "status": "watching",
       "priority": "watching",
       "source": "hidden_growth_auto",
-      "last_seen_in_screener": "2026-11-28",
+      "last_seen_in_screener": "2026-12-01",
       "archive_reason": null,
-      "archived_date": "2026-11-28",
-      "reactivated_date": "2026-11-28"
+      "archived_date": "2026-12-01",
+      "reactivated_date": "2026-12-01"
     },
     {
       "ticker": "XNCR",
@@ -10652,7 +10652,7 @@
       "priority": "momentum",
       "focus_promoted_date": "2026-10-27",
       "source": "momentum_leader_auto",
-      "last_seen_in_screener": "2026-11-28",
+      "last_seen_in_screener": "2026-12-01",
       "last_momentum_fire_date": "2026-11-24",
       "prev_source": "stage_transition_auto",
       "prev_priority": "focus",
@@ -10729,7 +10729,7 @@
       "status": "watching",
       "priority": "momentum",
       "source": "momentum_leader_auto",
-      "last_seen_in_screener": "2026-11-27",
+      "last_seen_in_screener": "2026-12-01",
       "focus_promoted_date": "2026-10-31",
       "last_momentum_fire_date": "2026-11-11",
       "prev_source": "hidden_growth_auto",
@@ -10825,7 +10825,7 @@
       "priority": "momentum",
       "source": "momentum_leader_auto",
       "focus_promoted_date": "2026-11-03",
-      "last_seen_in_screener": "2026-11-28",
+      "last_seen_in_screener": "2026-12-01",
       "last_momentum_fire_date": "2026-11-07",
       "prev_source": "hidden_growth_auto",
       "prev_priority": "focus",
@@ -10838,12 +10838,12 @@
       "stop": null,
       "thesis": "Hidden Growth fundamental accumulation",
       "added": "2026-11-03",
-      "status": "watching",
-      "priority": "watching",
+      "status": "archived",
+      "priority": "archived",
       "source": "hidden_growth_auto",
       "last_seen_in_screener": "2026-11-28",
-      "archive_reason": null,
-      "archived_date": "2026-11-28",
+      "archive_reason": "age_out",
+      "archived_date": "2026-12-01",
       "reactivated_date": "2026-11-28"
     },
     {
@@ -10902,7 +10902,7 @@
       "source": "hidden_growth_auto",
       "focus_promoted_date": "2026-11-10",
       "entry_ready_date": "2026-11-28",
-      "last_seen_in_screener": "2026-11-28",
+      "last_seen_in_screener": "2026-12-01",
       "demoted_from_entry_ready_date": "2026-11-18",
       "demote_reason": "entry-ready cap \u2014 outranked"
     },
@@ -11050,11 +11050,14 @@
       "stop": null,
       "thesis": "Relative strength leader \u2014 stock-level signal",
       "added": "2026-11-06",
-      "status": "watching",
-      "priority": "focus",
+      "status": "archived",
+      "priority": "archived",
       "focus_promoted_date": "2026-11-06",
       "source": "rs_leader_auto",
-      "last_seen_in_screener": "2026-11-10"
+      "last_seen_in_screener": "2026-11-10",
+      "archive_reason": "age_out",
+      "archived_date": "2026-12-01",
+      "demote_reason": "stale_cold \u2014 not in screener since 2026-11-10"
     },
     {
       "ticker": "THC",
@@ -11156,7 +11159,7 @@
       "priority": "archived",
       "focus_promoted_date": "2026-11-07",
       "source": "rs_leader_auto",
-      "last_seen_in_screener": "2026-11-27",
+      "last_seen_in_screener": "2026-12-01",
       "entry_ready_date": "2026-11-19",
       "demoted_from_entry_ready_date": "2026-11-14",
       "demote_reason": "entry-ready cap \u2014 outranked",
@@ -11186,13 +11189,13 @@
       "thesis": "Parent ETF rotating IN (HOT/RISING) \u2014 name setting up Stage 2 reclaim",
       "added": "2026-11-07",
       "status": "watching",
-      "priority": "entry-ready",
+      "priority": "focus",
       "focus_promoted_date": "2026-11-07",
       "source": "rotation_catalyst_auto",
-      "last_seen_in_screener": "2026-11-28",
-      "entry_ready_date": "2026-11-28",
-      "demoted_from_entry_ready_date": "2026-11-18",
-      "demote_reason": "entry-ready cap \u2014 outranked"
+      "last_seen_in_screener": "2026-12-01",
+      "entry_ready_date": null,
+      "demoted_from_entry_ready_date": "2026-12-01",
+      "demote_reason": "no longer meets Ready-to-Enter criteria"
     },
     {
       "ticker": "FNV",
@@ -11279,7 +11282,7 @@
       "priority": "archived",
       "source": "breakout_auto",
       "focus_promoted_date": "2026-11-10",
-      "last_seen_in_screener": "2026-11-24",
+      "last_seen_in_screener": "2026-12-01",
       "entry_ready_date": "2026-11-18",
       "demoted_from_entry_ready_date": "2026-11-17",
       "demote_reason": "entry-ready cap \u2014 outranked",
@@ -11293,10 +11296,13 @@
       "stop": null,
       "thesis": "Relative strength leader \u2014 stock-level signal",
       "added": "2026-11-10",
-      "status": "watching",
-      "priority": "focus",
+      "status": "archived",
+      "priority": "archived",
       "focus_promoted_date": "2026-11-10",
-      "source": "rs_leader_auto"
+      "source": "rs_leader_auto",
+      "archive_reason": "age_out",
+      "archived_date": "2026-12-01",
+      "demote_reason": "stale_cold \u2014 not in screener since 2026-11-10"
     },
     {
       "ticker": "GTN",
@@ -11305,11 +11311,14 @@
       "stop": null,
       "thesis": "Stage 1\u21922 reclaim \u2014 sector ETF rotating in (rank \u0394 \u2264 -5 over 5d)",
       "added": "2026-11-10",
-      "status": "watching",
-      "priority": "focus",
+      "status": "archived",
+      "priority": "archived",
       "focus_promoted_date": "2026-11-10",
       "source": "stage_transition_auto",
-      "last_seen_in_screener": "2026-11-10"
+      "last_seen_in_screener": "2026-11-10",
+      "archive_reason": "age_out",
+      "archived_date": "2026-12-01",
+      "demote_reason": "stale_cold \u2014 not in screener since 2026-11-10"
     },
     {
       "ticker": "ARGX",
@@ -11338,7 +11347,7 @@
       "priority": "focus",
       "source": "hidden_growth_auto",
       "focus_promoted_date": "2026-11-11",
-      "last_seen_in_screener": "2026-11-27"
+      "last_seen_in_screener": "2026-12-01"
     },
     {
       "ticker": "ZYME",
@@ -11351,7 +11360,7 @@
       "priority": "focus",
       "source": "hidden_growth_auto",
       "focus_promoted_date": "2026-11-11",
-      "last_seen_in_screener": "2026-11-12",
+      "last_seen_in_screener": "2026-12-01",
       "entry_ready_date": null,
       "demoted_from_entry_ready_date": "2026-11-13",
       "demote_reason": "entry-ready cap \u2014 outranked"
@@ -11456,7 +11465,7 @@
       "status": "watching",
       "priority": "focus",
       "source": "breakout_auto",
-      "last_seen_in_screener": "2026-11-28",
+      "last_seen_in_screener": "2026-12-01",
       "focus_promoted_date": "2026-11-20"
     },
     {
@@ -11481,7 +11490,7 @@
       "status": "watching",
       "priority": "watching",
       "source": "hidden_growth_auto",
-      "last_seen_in_screener": "2026-11-28"
+      "last_seen_in_screener": "2026-12-01"
     },
     {
       "ticker": "ZIM",
@@ -11542,7 +11551,7 @@
       "status": "watching",
       "priority": "watching",
       "source": "hidden_growth_auto",
-      "last_seen_in_screener": "2026-11-28"
+      "last_seen_in_screener": "2026-12-01"
     },
     {
       "ticker": "BAM",
@@ -11555,7 +11564,7 @@
       "priority": "focus",
       "source": "screener_auto",
       "focus_promoted_date": "2026-11-28",
-      "last_seen_in_screener": "2026-11-28"
+      "last_seen_in_screener": "2026-12-01"
     },
     {
       "ticker": "ANF",
@@ -11567,8 +11576,8 @@
       "status": "watching",
       "priority": "momentum",
       "source": "momentum_leader_auto",
-      "last_momentum_fire_date": "2026-11-28",
-      "last_seen_in_screener": "2026-11-28"
+      "last_momentum_fire_date": "2026-12-01",
+      "last_seen_in_screener": "2026-12-01"
     }
   ],
   "tickers": [
