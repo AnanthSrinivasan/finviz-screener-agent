@@ -1,42 +1,4 @@
 {
-  "last_book_post_ts": "2026-12-01T03:53:50.535990Z",
-  "events_since_last": [
-    {
-      "kind": "stop_hit",
-      "ticker": "TNA",
-      "message": "\ud83d\udea8 STOP HIT: TNA @ $52.60 \u2014 exit immediately (stop $56.58)",
-      "current_price": 52.6,
-      "stop_price": 56.58,
-      "ts": "2026-12-01T04:30:58.912669Z"
-    },
-    {
-      "kind": "stop_hit",
-      "ticker": "QLD",
-      "message": "\ud83d\udea8 STOP HIT: QLD @ $73.33 \u2014 exit immediately (stop $86.99)",
-      "current_price": 73.33,
-      "stop_price": 86.99,
-      "ts": "2026-12-01T04:30:58.912669Z"
-    },
-    {
-      "kind": "exit_atr",
-      "ticker": "QLD",
-      "message": "\ud83d\udd34 EXIT_ATR \u2014 QLD ATR mult -2.39, P&L $+1,442",
-      "alert_type": "EXIT_ATR",
-      "ts": "2026-12-01T04:30:58.912669Z"
-    },
-    {
-      "kind": "warn_atr",
-      "ticker": "TNA",
-      "message": "\ud83d\udfe1 WARN_ATR \u2014 TNA ATR mult -1.04",
-      "alert_type": "WARN_ATR",
-      "ts": "2026-12-01T04:30:58.912669Z"
-    },
-    {
-      "kind": "peel_signal",
-      "ticker": "FLYW",
-      "message": "\ud83d\udfe2 PEEL SIGNAL \u2014 FLYW ATR mult 4.75x",
-      "alert_type": "PEEL",
-      "ts": "2026-12-01T04:30:58.912669Z"
-    }
-  ]
+  "last_book_post_ts": "2026-12-01T04:51:42.438616Z",
+  "events_since_last": []
 }
