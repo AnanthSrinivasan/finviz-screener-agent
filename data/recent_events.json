@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-01T03:53:45.965354Z",
+  "updated": "2026-12-01T04:30:53.701377Z",
   "events": [
-    {
-      "ts": "2026-10-13T19:52:52.771665Z",
-      "date": "2026-10-13",
-      "category": "retro_patch",
-      "title": "DELL fill patched +0.2% \u2192 -1.2% (was NEUTRAL, now LOSS)",
-      "severity": "med"
-    },
     {
       "ts": "2026-10-13T20:07:49.621785Z",
       "date": "2026-10-13",
@@ -346,6 +339,13 @@
     },
     {
       "ts": "2026-12-01T03:53:45.965354Z",
+      "date": "2026-12-01",
+      "category": "peel_signal",
+      "title": "FLYW peel signal \u2014 ATR mult 4.75x",
+      "severity": "med"
+    },
+    {
+      "ts": "2026-12-01T04:30:53.701377Z",
       "date": "2026-12-01",
       "category": "peel_signal",
       "title": "FLYW peel signal \u2014 ATR mult 4.75x",
