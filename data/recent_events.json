@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-01T09:37:33.166617Z",
+  "updated": "2026-12-02T11:49:26.486209Z",
   "events": [
-    {
-      "ts": "2026-10-13T23:48:56.317451Z",
-      "date": "2026-10-14",
-      "category": "peel_signal",
-      "title": "PLTR peel signal \u2014 ATR mult 4.99x",
-      "severity": "med"
-    },
     {
       "ts": "2026-10-14T23:30:53.448021Z",
       "date": "2026-10-14",
@@ -349,6 +342,13 @@
       "date": "2026-12-01",
       "category": "market_state",
       "title": "Market: RED \u2192 CAUTION",
+      "severity": "med"
+    },
+    {
+      "ts": "2026-12-02T11:49:26.486209Z",
+      "date": "2026-12-02",
+      "category": "peel_signal",
+      "title": "FLYW peel signal \u2014 ATR mult 4.97x",
       "severity": "med"
     }
   ]

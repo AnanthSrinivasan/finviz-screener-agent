@@ -1,11 +1,11 @@
 {
   "TPC": {
-    "stop_price": 86.69,
+    "stop_price": 90.49,
     "entry_price": 92.77,
     "atr_pct": 4.909560723514212,
     "entry_date": "2026-11-24",
-    "highest_price_seen": 95.8,
-    "peak_gain_pct": 3.27,
+    "highest_price_seen": 99.48,
+    "peak_gain_pct": 7.23,
     "breakeven_activated": false,
     "target1": 106.69,
     "target2": 120.6,
@@ -54,21 +54,45 @@
     "stop_price": 61.52
   },
   "EQH": {
-    "stop_price": 51.49,
+    "stop_price": 52.24,
     "entry_price": 55.05,
     "atr_pct": 3.234011627906977,
-    "entry_date": "2026-12-01"
+    "entry_date": "2026-12-01",
+    "highest_price_seen": 55.8,
+    "peak_gain_pct": 1.36,
+    "breakeven_activated": false,
+    "target1": 63.31,
+    "target2": 71.56,
+    "target1_hit": false,
+    "t1_peeled": false,
+    "t2_peeled": false
   },
   "EXPD": {
-    "stop_price": 188.61,
+    "stop_price": 193.47,
     "entry_price": 199.255,
     "atr_pct": 2.671353251318102,
-    "entry_date": "2026-12-01"
+    "entry_date": "2026-12-01",
+    "highest_price_seen": 204.12,
+    "peak_gain_pct": 2.44,
+    "breakeven_activated": false,
+    "target1": 239.11,
+    "target2": 278.96,
+    "target1_hit": false,
+    "t1_peeled": false,
+    "t2_peeled": false
   },
   "MSGE": {
     "stop_price": 76.61,
     "entry_price": 82.06,
     "atr_pct": 3.3235938641344047,
-    "entry_date": "2026-12-01"
+    "entry_date": "2026-12-01",
+    "highest_price_seen": 82.06,
+    "peak_gain_pct": 0.0,
+    "breakeven_activated": false,
+    "target1": 94.37,
+    "target2": 106.68,
+    "target1_hit": false,
+    "t1_peeled": false,
+    "t2_peeled": false
   }
 }
