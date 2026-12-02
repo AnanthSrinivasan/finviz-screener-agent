@@ -1,6 +1,38 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "candidates": [
+    {
+      "ticker": "HNGE",
+      "signal_score": 5,
+      "eps_yy_ttm": 137.91,
+      "eps_qq": 2935.04,
+      "inst_trans": 8.08,
+      "appearances": 2,
+      "criteria": {
+        "persistence": false,
+        "eps_yy_strong": true,
+        "eps_qq_strong": true,
+        "inst_buying": true,
+        "stage2_perfect": true,
+        "ipo_lifecycle": true
+      }
+    },
+    {
+      "ticker": "NAVN",
+      "signal_score": 5,
+      "eps_yy_ttm": -83.69,
+      "eps_qq": 26.99,
+      "inst_trans": 6.55,
+      "appearances": 3,
+      "criteria": {
+        "persistence": true,
+        "eps_yy_strong": false,
+        "eps_qq_strong": true,
+        "inst_buying": true,
+        "stage2_perfect": true,
+        "ipo_lifecycle": true
+      }
+    },
     {
       "ticker": "AS",
       "signal_score": 4,
@@ -34,75 +66,27 @@
       }
     },
     {
-      "ticker": "ETON",
+      "ticker": "RDDT",
       "signal_score": 4,
-      "eps_yy_ttm": 806.82,
-      "eps_qq": 1580.03,
-      "inst_trans": 9.68,
-      "appearances": 2,
-      "criteria": {
-        "persistence": false,
-        "eps_yy_strong": true,
-        "eps_qq_strong": true,
-        "inst_buying": true,
-        "stage2_perfect": true,
-        "ipo_lifecycle": false
-      }
-    },
-    {
-      "ticker": "LIND",
-      "signal_score": 4,
-      "eps_yy_ttm": 99.88,
-      "eps_qq": 40488.89,
-      "inst_trans": 4.74,
+      "eps_yy_ttm": 175.5,
+      "eps_qq": 74.89,
+      "inst_trans": 7.48,
       "appearances": 1,
       "criteria": {
         "persistence": false,
         "eps_yy_strong": true,
         "eps_qq_strong": true,
         "inst_buying": true,
-        "stage2_perfect": true,
-        "ipo_lifecycle": false
-      }
-    },
-    {
-      "ticker": "NAVN",
-      "signal_score": 4,
-      "eps_yy_ttm": -83.69,
-      "eps_qq": 26.99,
-      "inst_trans": 6.55,
-      "appearances": 2,
-      "criteria": {
-        "persistence": false,
-        "eps_yy_strong": false,
-        "eps_qq_strong": true,
-        "inst_buying": true,
-        "stage2_perfect": true,
+        "stage2_perfect": false,
         "ipo_lifecycle": true
       }
     },
     {
-      "ticker": "AXGN",
+      "ticker": "CBRL",
       "signal_score": 3,
-      "eps_yy_ttm": -1274.47,
-      "eps_qq": 163.19,
-      "inst_trans": 8.86,
-      "appearances": 2,
-      "criteria": {
-        "persistence": false,
-        "eps_yy_strong": false,
-        "eps_qq_strong": true,
-        "inst_buying": true,
-        "stage2_perfect": true,
-        "ipo_lifecycle": false
-      }
-    },
-    {
-      "ticker": "EMBC",
-      "signal_score": 3,
-      "eps_yy_ttm": 37.66,
-      "eps_qq": 160.87,
-      "inst_trans": 4.01,
+      "eps_yy_ttm": -32.14,
+      "eps_qq": 79.97,
+      "inst_trans": 3.51,
       "appearances": 1,
       "criteria": {
         "persistence": false,
@@ -114,12 +98,12 @@
       }
     },
     {
-      "ticker": "PRCH",
+      "ticker": "FOXA",
       "signal_score": 3,
-      "eps_yy_ttm": -68.81,
-      "eps_qq": 192.7,
-      "inst_trans": 3.54,
-      "appearances": 2,
+      "eps_yy_ttm": 7.09,
+      "eps_qq": 67.36,
+      "inst_trans": 6.74,
+      "appearances": 1,
       "criteria": {
         "persistence": false,
         "eps_yy_strong": false,
@@ -130,27 +114,11 @@
       }
     },
     {
-      "ticker": "VIA",
+      "ticker": "U",
       "signal_score": 3,
-      "eps_yy_ttm": 15.63,
-      "eps_qq": 50.44,
-      "inst_trans": 10.26,
-      "appearances": 2,
-      "criteria": {
-        "persistence": false,
-        "eps_yy_strong": false,
-        "eps_qq_strong": true,
-        "inst_buying": true,
-        "stage2_perfect": true,
-        "ipo_lifecycle": false
-      }
-    },
-    {
-      "ticker": "XNCR",
-      "signal_score": 3,
-      "eps_yy_ttm": 11.51,
-      "eps_qq": 721.36,
-      "inst_trans": 6.02,
+      "eps_yy_ttm": 24.19,
+      "eps_qq": 182.87,
+      "inst_trans": 4.23,
       "appearances": 2,
       "criteria": {
         "persistence": false,
