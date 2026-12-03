@@ -1,4 +1,42 @@
 {
   "last_book_post_ts": "2026-12-03T15:53:39.136937Z",
-  "events_since_last": []
+  "events_since_last": [
+    {
+      "kind": "stop_hit",
+      "ticker": "TNA",
+      "message": "\ud83d\udea8 STOP HIT: TNA @ $53.97 \u2014 exit immediately (stop $56.58)",
+      "current_price": 53.97,
+      "stop_price": 56.58,
+      "ts": "2026-12-03T16:21:37.224516Z"
+    },
+    {
+      "kind": "stop_hit",
+      "ticker": "QLD",
+      "message": "\ud83d\udea8 STOP HIT: QLD @ $76.52 \u2014 exit immediately (stop $86.99)",
+      "current_price": 76.52,
+      "stop_price": 86.99,
+      "ts": "2026-12-03T16:21:37.224516Z"
+    },
+    {
+      "kind": "exit_atr",
+      "ticker": "QLD",
+      "message": "\ud83d\udd34 EXIT_ATR \u2014 QLD ATR mult -1.85, P&L $+2,080",
+      "alert_type": "EXIT_ATR",
+      "ts": "2026-12-03T16:21:37.224516Z"
+    },
+    {
+      "kind": "peel_signal",
+      "ticker": "FLYW",
+      "message": "\ud83d\udfe2 PEEL SIGNAL \u2014 FLYW ATR mult 4.13x",
+      "alert_type": "PEEL",
+      "ts": "2026-12-03T16:21:37.224516Z"
+    },
+    {
+      "kind": "peel_signal",
+      "ticker": "CHYM",
+      "message": "\ud83d\udfe2 PEEL SIGNAL \u2014 CHYM ATR mult 4.00x",
+      "alert_type": "PEEL",
+      "ts": "2026-12-03T16:21:37.224516Z"
+    }
+  ]
 }
