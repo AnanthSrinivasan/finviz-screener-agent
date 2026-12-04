@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-04T10:27:24.923964Z",
+  "updated": "2026-12-04T21:30:10.415571Z",
   "events": [
-    {
-      "ts": "2026-10-20T21:48:03.294505Z",
-      "date": "2026-10-20",
-      "category": "peel_signal",
-      "title": "CVX peel signal \u2014 ATR mult 4.14x",
-      "severity": "med"
-    },
     {
       "ts": "2026-10-21T18:05:11.670875Z",
       "date": "2026-10-21",
@@ -350,6 +343,13 @@
       "category": "market_state",
       "title": "Market: CAUTION \u2192 RED",
       "severity": "high"
+    },
+    {
+      "ts": "2026-12-04T21:30:10.415571Z",
+      "date": "2026-12-04",
+      "category": "peel_signal",
+      "title": "FLYW peel signal \u2014 ATR mult 5.46x",
+      "severity": "med"
     }
   ]
 }
