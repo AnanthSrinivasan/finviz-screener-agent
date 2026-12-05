@@ -1,0 +1,54 @@
+{
+  "month": "2026-11",
+  "window": {
+    "start": "2026-11-01",
+    "end": "2026-11-30"
+  },
+  "generated": "2026-12-05",
+  "trades": [
+    {
+      "ticker": "TOST",
+      "entry_price": 35.5,
+      "entry_date": "2026-11-04",
+      "close_date": "2026-11-05",
+      "status": "scored",
+      "leak": "disciplined",
+      "delta_usd": -527.64,
+      "note": "beat the system by $528 \u2014 good exit",
+      "shares_sold": 200.0,
+      "actual_exit_price": 34.48,
+      "actual_exit_date": "2026-11-05",
+      "system_exit_price": 31.84,
+      "system_exit_date": "2026-11-19",
+      "system_exit_kind": "stop"
+    }
+  ],
+  "buckets": {
+    "hold_in_hope": {
+      "count": 0,
+      "delta_usd": 0,
+      "tickers": []
+    },
+    "round_trip": {
+      "count": 0,
+      "delta_usd": 0,
+      "tickers": []
+    },
+    "early_exit": {
+      "count": 0,
+      "delta_usd": 0,
+      "tickers": []
+    },
+    "disciplined": {
+      "count": 1,
+      "delta_usd": -527.64,
+      "tickers": [
+        "TOST"
+      ]
+    }
+  },
+  "total_left_usd": 0,
+  "scored_count": 1,
+  "unscored_count": 0,
+  "disciplined_count": 1
+}
