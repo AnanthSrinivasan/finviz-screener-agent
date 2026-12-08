@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-08",
   "candidates": [
     {
-      "ticker": "BTSG",
+      "ticker": "HNGE",
       "signal_score": 6,
-      "eps_yy_ttm": 157.24,
-      "eps_qq": 78.38,
-      "inst_trans": 4.03,
+      "eps_yy_ttm": 137.91,
+      "eps_qq": 2935.04,
+      "inst_trans": 7.8,
       "appearances": 3,
       "criteria": {
         "persistence": true,
@@ -18,17 +18,17 @@
       }
     },
     {
-      "ticker": "HNGE",
+      "ticker": "BTSG",
       "signal_score": 5,
-      "eps_yy_ttm": 137.91,
-      "eps_qq": 2935.04,
-      "inst_trans": 8.08,
-      "appearances": 2,
+      "eps_yy_ttm": 157.24,
+      "eps_qq": 78.38,
+      "inst_trans": 2.16,
+      "appearances": 3,
       "criteria": {
-        "persistence": false,
+        "persistence": true,
         "eps_yy_strong": true,
         "eps_qq_strong": true,
-        "inst_buying": true,
+        "inst_buying": false,
         "stage2_perfect": true,
         "ipo_lifecycle": true
       }
@@ -38,7 +38,7 @@
       "signal_score": 5,
       "eps_yy_ttm": -83.69,
       "eps_qq": 26.99,
-      "inst_trans": 6.55,
+      "inst_trans": 6.16,
       "appearances": 3,
       "criteria": {
         "persistence": true,
@@ -54,8 +54,8 @@
       "signal_score": 5,
       "eps_yy_ttm": 40.09,
       "eps_qq": 67.99,
-      "inst_trans": 4.93,
-      "appearances": 4,
+      "inst_trans": 4.95,
+      "appearances": 3,
       "criteria": {
         "persistence": true,
         "eps_yy_strong": false,
@@ -70,7 +70,7 @@
       "signal_score": 5,
       "eps_yy_ttm": 167.78,
       "eps_qq": 113.89,
-      "inst_trans": 5.95,
+      "inst_trans": 5.36,
       "appearances": 2,
       "criteria": {
         "persistence": false,
@@ -86,7 +86,7 @@
       "signal_score": 4,
       "eps_yy_ttm": 78.36,
       "eps_qq": 93.58,
-      "inst_trans": 16.04,
+      "inst_trans": 16.06,
       "appearances": 1,
       "criteria": {
         "persistence": false,
@@ -98,27 +98,11 @@
       }
     },
     {
-      "ticker": "ATRC",
-      "signal_score": 4,
-      "eps_yy_ttm": 150.33,
-      "eps_qq": 1557.14,
-      "inst_trans": -0.21,
-      "appearances": 3,
-      "criteria": {
-        "persistence": true,
-        "eps_yy_strong": true,
-        "eps_qq_strong": true,
-        "inst_buying": false,
-        "stage2_perfect": true,
-        "ipo_lifecycle": false
-      }
-    },
-    {
       "ticker": "CHYM",
       "signal_score": 4,
       "eps_yy_ttm": 107.82,
       "eps_qq": 174.76,
-      "inst_trans": 12.6,
+      "inst_trans": 12.46,
       "appearances": 2,
       "criteria": {
         "persistence": false,
@@ -126,54 +110,6 @@
         "eps_qq_strong": true,
         "inst_buying": true,
         "stage2_perfect": true,
-        "ipo_lifecycle": false
-      }
-    },
-    {
-      "ticker": "ETON",
-      "signal_score": 4,
-      "eps_yy_ttm": 806.82,
-      "eps_qq": 1580.03,
-      "inst_trans": 9.68,
-      "appearances": 1,
-      "criteria": {
-        "persistence": false,
-        "eps_yy_strong": true,
-        "eps_qq_strong": true,
-        "inst_buying": true,
-        "stage2_perfect": true,
-        "ipo_lifecycle": false
-      }
-    },
-    {
-      "ticker": "LFST",
-      "signal_score": 4,
-      "eps_yy_ttm": 886.97,
-      "eps_qq": 1942.86,
-      "inst_trans": 12.33,
-      "appearances": 2,
-      "criteria": {
-        "persistence": false,
-        "eps_yy_strong": true,
-        "eps_qq_strong": true,
-        "inst_buying": true,
-        "stage2_perfect": true,
-        "ipo_lifecycle": false
-      }
-    },
-    {
-      "ticker": "LSCC",
-      "signal_score": 4,
-      "eps_yy_ttm": 63.92,
-      "eps_qq": 285.64,
-      "inst_trans": 5.47,
-      "appearances": 3,
-      "criteria": {
-        "persistence": true,
-        "eps_yy_strong": true,
-        "eps_qq_strong": true,
-        "inst_buying": true,
-        "stage2_perfect": false,
         "ipo_lifecycle": false
       }
     },
@@ -182,7 +118,7 @@
       "signal_score": 4,
       "eps_yy_ttm": 175.5,
       "eps_qq": 74.89,
-      "inst_trans": 7.48,
+      "inst_trans": 7.41,
       "appearances": 1,
       "criteria": {
         "persistence": false,
@@ -198,7 +134,55 @@
       "signal_score": 3,
       "eps_yy_ttm": -1274.47,
       "eps_qq": 163.19,
-      "inst_trans": 8.86,
+      "inst_trans": 8.37,
+      "appearances": 2,
+      "criteria": {
+        "persistence": false,
+        "eps_yy_strong": false,
+        "eps_qq_strong": true,
+        "inst_buying": true,
+        "stage2_perfect": true,
+        "ipo_lifecycle": false
+      }
+    },
+    {
+      "ticker": "FOX",
+      "signal_score": 3,
+      "eps_yy_ttm": 7.09,
+      "eps_qq": 67.36,
+      "inst_trans": 5.94,
+      "appearances": 2,
+      "criteria": {
+        "persistence": false,
+        "eps_yy_strong": false,
+        "eps_qq_strong": true,
+        "inst_buying": true,
+        "stage2_perfect": true,
+        "ipo_lifecycle": false
+      }
+    },
+    {
+      "ticker": "FOXA",
+      "signal_score": 3,
+      "eps_yy_ttm": 7.09,
+      "eps_qq": 67.36,
+      "inst_trans": 6.67,
+      "appearances": 2,
+      "criteria": {
+        "persistence": false,
+        "eps_yy_strong": false,
+        "eps_qq_strong": true,
+        "inst_buying": true,
+        "stage2_perfect": true,
+        "ipo_lifecycle": false
+      }
+    },
+    {
+      "ticker": "PRCH",
+      "signal_score": 3,
+      "eps_yy_ttm": -68.81,
+      "eps_qq": 192.7,
+      "inst_trans": 3.03,
       "appearances": 2,
       "criteria": {
         "persistence": false,
@@ -214,7 +198,7 @@
       "signal_score": 3,
       "eps_yy_ttm": 0.0,
       "eps_qq": 116.37,
-      "inst_trans": -2.18,
+      "inst_trans": -2.26,
       "appearances": 1,
       "criteria": {
         "persistence": false,
@@ -226,12 +210,12 @@
       }
     },
     {
-      "ticker": "UPBD",
+      "ticker": "U",
       "signal_score": 3,
-      "eps_yy_ttm": 27.18,
-      "eps_qq": 159.78,
-      "inst_trans": 3.9,
-      "appearances": 1,
+      "eps_yy_ttm": 24.19,
+      "eps_qq": 182.87,
+      "inst_trans": 5.07,
+      "appearances": 2,
       "criteria": {
         "persistence": false,
         "eps_yy_strong": false,
@@ -247,7 +231,7 @@
       "eps_yy_ttm": 11.51,
       "eps_qq": 721.36,
       "inst_trans": 6.02,
-      "appearances": 2,
+      "appearances": 1,
       "criteria": {
         "persistence": false,
         "eps_yy_strong": false,
