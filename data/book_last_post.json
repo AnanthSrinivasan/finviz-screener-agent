@@ -1,4 +1,19 @@
 {
   "last_book_post_ts": "2026-12-08T03:00:17.737651Z",
-  "events_since_last": []
+  "events_since_last": [
+    {
+      "kind": "peel_signal",
+      "ticker": "FLYW",
+      "message": "\ud83d\udfe2 PEEL SIGNAL \u2014 FLYW ATR mult 4.77x",
+      "alert_type": "PEEL",
+      "ts": "2026-12-08T03:24:05.223068Z"
+    },
+    {
+      "kind": "peel_signal",
+      "ticker": "CHYM",
+      "message": "\ud83d\udfe2 PEEL SIGNAL \u2014 CHYM ATR mult 4.77x",
+      "alert_type": "PEEL",
+      "ts": "2026-12-08T03:24:05.223068Z"
+    }
+  ]
 }
