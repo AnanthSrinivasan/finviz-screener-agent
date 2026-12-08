@@ -1,20 +1,6 @@
 {
-  "updated": "2026-12-08T03:24:01.560894Z",
+  "updated": "2026-12-08T03:42:25.544307Z",
   "events": [
-    {
-      "ts": "2026-10-27T18:42:50.162392Z",
-      "date": "2026-10-27",
-      "category": "retro_patch",
-      "title": "CVX fill patched +0.5% \u2192 -0.9%",
-      "severity": "med"
-    },
-    {
-      "ts": "2026-10-27T18:42:50.163183Z",
-      "date": "2026-10-27",
-      "category": "retro_patch",
-      "title": "GLBE fill patched -2.4% \u2192 -3.6%",
-      "severity": "med"
-    },
     {
       "ts": "2026-10-29T00:28:38.680624Z",
       "date": "2026-10-28",
@@ -346,6 +332,20 @@
     },
     {
       "ts": "2026-12-08T03:24:01.560894Z",
+      "date": "2026-12-08",
+      "category": "peel_signal",
+      "title": "CHYM peel signal \u2014 ATR mult 4.77x",
+      "severity": "med"
+    },
+    {
+      "ts": "2026-12-08T03:42:24.185229Z",
+      "date": "2026-12-08",
+      "category": "peel_signal",
+      "title": "FLYW peel signal \u2014 ATR mult 4.77x",
+      "severity": "med"
+    },
+    {
+      "ts": "2026-12-08T03:42:25.544307Z",
       "date": "2026-12-08",
       "category": "peel_signal",
       "title": "CHYM peel signal \u2014 ATR mult 4.77x",
