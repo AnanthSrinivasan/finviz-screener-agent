@@ -1,57 +1,12 @@
 {
-  "consecutive_wins": 0,
-  "consecutive_losses": 12,
-  "total_wins": 44,
-  "total_losses": 72,
-  "current_sizing_mode": "suspended",
+  "consecutive_wins": 4,
+  "consecutive_losses": 0,
+  "total_wins": 48,
+  "total_losses": 73,
+  "current_sizing_mode": "normal",
   "sizing_override": null,
-  "last_updated": "2026-11-05",
+  "last_updated": "2026-12-08",
   "recent_trades": [
-    {
-      "ticker": "ARKG",
-      "result": "loss",
-      "result_pct": -2.94,
-      "date": "2026-08-31",
-      "side": "SELL",
-      "source": "auto_detected",
-      "profit_loss_usd": -122.0
-    },
-    {
-      "ticker": "ARKK",
-      "result": "neutral",
-      "result_pct": -0.69,
-      "date": "2026-08-31",
-      "side": "SELL",
-      "source": "auto_detected",
-      "profit_loss_usd": -1.25
-    },
-    {
-      "ticker": "FUTU",
-      "result": "win",
-      "result_pct": 1.17,
-      "date": "2026-08-31",
-      "side": "SELL",
-      "source": "auto_detected",
-      "profit_loss_usd": 80.85
-    },
-    {
-      "ticker": "RBRK",
-      "result": "loss",
-      "result_pct": -5.05,
-      "date": "2026-08-31",
-      "side": "SELL",
-      "source": "auto_detected",
-      "profit_loss_usd": -232.0
-    },
-    {
-      "ticker": "QLD",
-      "result": "loss",
-      "result_pct": -1.81,
-      "date": "2026-08-31",
-      "side": "SELL",
-      "source": "auto_detected",
-      "profit_loss_usd": -37.0
-    },
     {
       "ticker": "HNGE",
       "result": "loss",
@@ -276,6 +231,51 @@
       "side": "SELL",
       "source": "auto_detected",
       "profit_loss_usd": -78.0
+    },
+    {
+      "ticker": "FROG",
+      "result": "loss",
+      "result_pct": -9.37,
+      "date": "2026-12-08",
+      "side": "SELL",
+      "source": "auto_detected",
+      "profit_loss_usd": -1004.32
+    },
+    {
+      "ticker": "TOST",
+      "result": "win",
+      "result_pct": 1.28,
+      "date": "2026-12-08",
+      "side": "SELL",
+      "source": "auto_detected",
+      "profit_loss_usd": 132.0
+    },
+    {
+      "ticker": "U",
+      "result": "win",
+      "result_pct": 3.23,
+      "date": "2026-12-08",
+      "side": "SELL",
+      "source": "auto_detected",
+      "profit_loss_usd": 316.0
+    },
+    {
+      "ticker": "TNA",
+      "result": "win",
+      "result_pct": 4.39,
+      "date": "2026-12-08",
+      "side": "SELL",
+      "source": "auto_detected",
+      "profit_loss_usd": 430.0
+    },
+    {
+      "ticker": "QLD",
+      "result": "win",
+      "result_pct": 5.92,
+      "date": "2026-12-08",
+      "side": "SELL",
+      "source": "auto_detected",
+      "profit_loss_usd": 783.0
     }
   ],
   "market_state": "RED",
