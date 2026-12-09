@@ -1,20 +1,6 @@
 {
-  "updated": "2026-12-09T00:07:57.834484Z",
+  "updated": "2026-12-09T00:34:32.319452Z",
   "events": [
-    {
-      "ts": "2026-11-06T01:12:16.105113Z",
-      "date": "2026-11-05",
-      "category": "market_state",
-      "title": "Market: THRUST \u2192 DANGER",
-      "severity": "high"
-    },
-    {
-      "ts": "2026-11-07T00:27:51.890854Z",
-      "date": "2026-11-06",
-      "category": "market_state",
-      "title": "Market: DANGER \u2192 CAUTION",
-      "severity": "med"
-    },
     {
       "ts": "2026-11-10T03:00:51.433347Z",
       "date": "2026-11-09",
@@ -346,6 +332,20 @@
     },
     {
       "ts": "2026-12-09T00:07:57.834484Z",
+      "date": "2026-12-09",
+      "category": "peel_signal",
+      "title": "CHYM peel signal \u2014 ATR mult 4.74x",
+      "severity": "med"
+    },
+    {
+      "ts": "2026-12-09T00:34:30.993171Z",
+      "date": "2026-12-09",
+      "category": "peel_signal",
+      "title": "FLYW peel signal \u2014 ATR mult 4.30x",
+      "severity": "med"
+    },
+    {
+      "ts": "2026-12-09T00:34:32.319452Z",
       "date": "2026-12-09",
       "category": "peel_signal",
       "title": "CHYM peel signal \u2014 ATR mult 4.74x",
