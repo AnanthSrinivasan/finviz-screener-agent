@@ -1,20 +1,6 @@
 {
-  "updated": "2026-12-08T05:45:55.518815Z",
+  "updated": "2026-12-09T00:07:57.834484Z",
   "events": [
-    {
-      "ts": "2026-11-04T22:48:00.755607Z",
-      "date": "2026-11-04",
-      "category": "retro_patch",
-      "title": "PLTR fill patched -8.2% \u2192 -7.2%",
-      "severity": "med"
-    },
-    {
-      "ts": "2026-11-05T01:06:53.955351Z",
-      "date": "2026-11-04",
-      "category": "market_state",
-      "title": "Market: RED \u2192 THRUST",
-      "severity": "low"
-    },
     {
       "ts": "2026-11-06T01:12:16.105113Z",
       "date": "2026-11-05",
@@ -349,6 +335,20 @@
       "date": "2026-12-08",
       "category": "retro_patch",
       "title": "QLD fill patched +5.9% \u2192 +5.2%",
+      "severity": "med"
+    },
+    {
+      "ts": "2026-12-09T00:07:56.000158Z",
+      "date": "2026-12-09",
+      "category": "peel_signal",
+      "title": "FLYW peel signal \u2014 ATR mult 4.30x",
+      "severity": "med"
+    },
+    {
+      "ts": "2026-12-09T00:07:57.834484Z",
+      "date": "2026-12-09",
+      "category": "peel_signal",
+      "title": "CHYM peel signal \u2014 ATR mult 4.74x",
       "severity": "med"
     }
   ]

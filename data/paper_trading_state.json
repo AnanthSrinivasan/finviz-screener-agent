@@ -1,11 +1,11 @@
 {
-  "consecutive_wins": 1,
-  "consecutive_losses": 0,
+  "consecutive_wins": 0,
+  "consecutive_losses": 2,
   "total_wins": 6,
-  "total_losses": 5,
-  "current_sizing_mode": "normal",
+  "total_losses": 7,
+  "current_sizing_mode": "reduced",
   "sizing_override": null,
-  "last_updated": "2026-11-25",
+  "last_updated": "2026-12-09",
   "recent_trades": [
     {
       "ticker": "MRVL",
@@ -142,6 +142,22 @@
       "date": "2026-11-25",
       "side": "SELL",
       "source": "peak_fallback"
+    },
+    {
+      "ticker": "SLDE",
+      "result": "loss",
+      "result_pct": -4.62,
+      "date": "2026-12-09",
+      "side": "SELL",
+      "source": "fill"
+    },
+    {
+      "ticker": "ETON",
+      "result": "loss",
+      "result_pct": -4.98,
+      "date": "2026-12-09",
+      "side": "SELL",
+      "source": "fill"
     }
   ]
 }
