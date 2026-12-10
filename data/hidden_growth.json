@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "candidates": [
     {
-      "ticker": "HNGE",
+      "ticker": "NAVN",
       "signal_score": 6,
-      "eps_yy_ttm": 137.91,
-      "eps_qq": 2935.04,
-      "inst_trans": 7.8,
+      "eps_yy_ttm": 65.01,
+      "eps_qq": 96.0,
+      "inst_trans": 6.16,
       "appearances": 3,
       "criteria": {
         "persistence": true,
@@ -18,31 +18,15 @@
       }
     },
     {
-      "ticker": "BTSG",
+      "ticker": "HNGE",
       "signal_score": 5,
-      "eps_yy_ttm": 157.24,
-      "eps_qq": 78.38,
-      "inst_trans": 2.16,
-      "appearances": 3,
+      "eps_yy_ttm": 137.91,
+      "eps_qq": 2935.04,
+      "inst_trans": 7.8,
+      "appearances": 2,
       "criteria": {
-        "persistence": true,
+        "persistence": false,
         "eps_yy_strong": true,
-        "eps_qq_strong": true,
-        "inst_buying": false,
-        "stage2_perfect": true,
-        "ipo_lifecycle": true
-      }
-    },
-    {
-      "ticker": "NAVN",
-      "signal_score": 5,
-      "eps_yy_ttm": -83.69,
-      "eps_qq": 26.99,
-      "inst_trans": 6.16,
-      "appearances": 3,
-      "criteria": {
-        "persistence": true,
-        "eps_yy_strong": false,
         "eps_qq_strong": true,
         "inst_buying": true,
         "stage2_perfect": true,
@@ -55,7 +39,7 @@
       "eps_yy_ttm": 40.09,
       "eps_qq": 67.99,
       "inst_trans": 4.95,
-      "appearances": 4,
+      "appearances": 3,
       "criteria": {
         "persistence": true,
         "eps_yy_strong": false,
@@ -98,12 +82,44 @@
       }
     },
     {
+      "ticker": "AS",
+      "signal_score": 4,
+      "eps_yy_ttm": 100.07,
+      "eps_qq": 60.1,
+      "inst_trans": 9.42,
+      "appearances": 1,
+      "criteria": {
+        "persistence": false,
+        "eps_yy_strong": true,
+        "eps_qq_strong": true,
+        "inst_buying": true,
+        "stage2_perfect": false,
+        "ipo_lifecycle": true
+      }
+    },
+    {
+      "ticker": "BTSG",
+      "signal_score": 4,
+      "eps_yy_ttm": 157.24,
+      "eps_qq": 78.38,
+      "inst_trans": 2.16,
+      "appearances": 2,
+      "criteria": {
+        "persistence": false,
+        "eps_yy_strong": true,
+        "eps_qq_strong": true,
+        "inst_buying": false,
+        "stage2_perfect": true,
+        "ipo_lifecycle": true
+      }
+    },
+    {
       "ticker": "CHYM",
       "signal_score": 4,
       "eps_yy_ttm": 107.82,
       "eps_qq": 174.76,
       "inst_trans": 12.46,
-      "appearances": 2,
+      "appearances": 1,
       "criteria": {
         "persistence": false,
         "eps_yy_strong": true,
@@ -114,12 +130,44 @@
       }
     },
     {
+      "ticker": "INGM",
+      "signal_score": 4,
+      "eps_yy_ttm": 60.93,
+      "eps_qq": 33.96,
+      "inst_trans": 8.59,
+      "appearances": 2,
+      "criteria": {
+        "persistence": false,
+        "eps_yy_strong": true,
+        "eps_qq_strong": false,
+        "inst_buying": true,
+        "stage2_perfect": true,
+        "ipo_lifecycle": true
+      }
+    },
+    {
+      "ticker": "KRMN",
+      "signal_score": 4,
+      "eps_yy_ttm": 344.74,
+      "eps_qq": 173.01,
+      "inst_trans": 17.63,
+      "appearances": 2,
+      "criteria": {
+        "persistence": false,
+        "eps_yy_strong": true,
+        "eps_qq_strong": true,
+        "inst_buying": true,
+        "stage2_perfect": false,
+        "ipo_lifecycle": true
+      }
+    },
+    {
       "ticker": "LFST",
       "signal_score": 4,
       "eps_yy_ttm": 886.97,
       "eps_qq": 1942.86,
       "inst_trans": 12.24,
-      "appearances": 2,
+      "appearances": 1,
       "criteria": {
         "persistence": false,
         "eps_yy_strong": true,
@@ -162,18 +210,50 @@
       }
     },
     {
-      "ticker": "ATER",
-      "signal_score": 3,
-      "eps_yy_ttm": -1.08,
-      "eps_qq": 68.08,
-      "inst_trans": 8.32,
-      "appearances": 1,
+      "ticker": "U",
+      "signal_score": 4,
+      "eps_yy_ttm": 24.19,
+      "eps_qq": 182.87,
+      "inst_trans": 5.07,
+      "appearances": 3,
       "criteria": {
-        "persistence": false,
+        "persistence": true,
         "eps_yy_strong": false,
         "eps_qq_strong": true,
         "inst_buying": true,
         "stage2_perfect": true,
+        "ipo_lifecycle": false
+      }
+    },
+    {
+      "ticker": "VOR",
+      "signal_score": 4,
+      "eps_yy_ttm": 109.51,
+      "eps_qq": 98.81,
+      "inst_trans": 9.5,
+      "appearances": 2,
+      "criteria": {
+        "persistence": false,
+        "eps_yy_strong": true,
+        "eps_qq_strong": true,
+        "inst_buying": true,
+        "stage2_perfect": true,
+        "ipo_lifecycle": false
+      }
+    },
+    {
+      "ticker": "AVAV",
+      "signal_score": 3,
+      "eps_yy_ttm": -179.16,
+      "eps_qq": 173.34,
+      "inst_trans": 3.81,
+      "appearances": 3,
+      "criteria": {
+        "persistence": true,
+        "eps_yy_strong": false,
+        "eps_qq_strong": true,
+        "inst_buying": true,
+        "stage2_perfect": false,
         "ipo_lifecycle": false
       }
     },
@@ -207,22 +287,6 @@
         "inst_buying": true,
         "stage2_perfect": false,
         "ipo_lifecycle": true
-      }
-    },
-    {
-      "ticker": "FOX",
-      "signal_score": 3,
-      "eps_yy_ttm": 7.09,
-      "eps_qq": 67.36,
-      "inst_trans": 5.94,
-      "appearances": 2,
-      "criteria": {
-        "persistence": false,
-        "eps_yy_strong": false,
-        "eps_qq_strong": true,
-        "inst_buying": true,
-        "stage2_perfect": true,
-        "ipo_lifecycle": false
       }
     },
     {
@@ -290,11 +354,27 @@
       }
     },
     {
-      "ticker": "U",
+      "ticker": "UPBD",
       "signal_score": 3,
-      "eps_yy_ttm": 24.19,
-      "eps_qq": 182.87,
-      "inst_trans": 5.07,
+      "eps_yy_ttm": 27.18,
+      "eps_qq": 159.78,
+      "inst_trans": 3.9,
+      "appearances": 1,
+      "criteria": {
+        "persistence": false,
+        "eps_yy_strong": false,
+        "eps_qq_strong": true,
+        "inst_buying": true,
+        "stage2_perfect": true,
+        "ipo_lifecycle": false
+      }
+    },
+    {
+      "ticker": "XNCR",
+      "signal_score": 3,
+      "eps_yy_ttm": 11.51,
+      "eps_qq": 721.36,
+      "inst_trans": 6.02,
       "appearances": 2,
       "criteria": {
         "persistence": false,
