@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-09T02:52:05.493952Z",
+  "updated": "2026-12-10T04:11:25.802778Z",
   "events": [
-    {
-      "ts": "2026-11-21T01:50:47.569380Z",
-      "date": "2026-11-20",
-      "category": "market_state",
-      "title": "Market: RED \u2192 DANGER",
-      "severity": "high"
-    },
     {
       "ts": "2026-11-24T05:01:49.600145Z",
       "date": "2026-11-24",
@@ -349,6 +342,13 @@
       "date": "2026-12-09",
       "category": "peel_signal",
       "title": "CHYM peel signal \u2014 ATR mult 4.74x",
+      "severity": "med"
+    },
+    {
+      "ts": "2026-12-10T04:11:25.802778Z",
+      "date": "2026-12-10",
+      "category": "peel_signal",
+      "title": "CHYM peel signal \u2014 ATR mult 5.24x",
       "severity": "med"
     }
   ]
