@@ -1,20 +1,6 @@
 {
-  "updated": "2026-12-10T04:11:25.802778Z",
+  "updated": "2026-12-10T04:57:07.290705Z",
   "events": [
-    {
-      "ts": "2026-11-24T05:01:49.600145Z",
-      "date": "2026-11-24",
-      "category": "market_state",
-      "title": "Market: DANGER \u2192 CAUTION",
-      "severity": "med"
-    },
-    {
-      "ts": "2026-11-25T03:50:26.879382Z",
-      "date": "2026-11-24",
-      "category": "market_state",
-      "title": "Market: CAUTION \u2192 RED",
-      "severity": "high"
-    },
     {
       "ts": "2026-11-27T21:59:47.624511Z",
       "date": "2026-11-27",
@@ -349,6 +335,20 @@
       "date": "2026-12-10",
       "category": "peel_signal",
       "title": "CHYM peel signal \u2014 ATR mult 5.24x",
+      "severity": "med"
+    },
+    {
+      "ts": "2026-12-10T04:57:05.592245Z",
+      "date": "2026-12-10",
+      "category": "peel_signal",
+      "title": "CHYM peel signal \u2014 ATR mult 5.24x",
+      "severity": "med"
+    },
+    {
+      "ts": "2026-12-10T04:57:07.290705Z",
+      "date": "2026-12-10",
+      "category": "retro_patch",
+      "title": "OKTA fill patched -6.9% \u2192 -6.4%",
       "severity": "med"
     }
   ]
