@@ -1,35 +1,4 @@
 {
-  "last_book_post_ts": "2026-12-11T06:37:17.015366Z",
-  "events_since_last": [
-    {
-      "kind": "stop_hit",
-      "ticker": "FLYW",
-      "message": "\ud83d\udea8 STOP HIT: FLYW @ $22.37 \u2014 exit immediately (stop $22.77)",
-      "current_price": 22.37,
-      "stop_price": 22.77,
-      "ts": "2026-12-11T07:00:33.167720Z"
-    },
-    {
-      "kind": "stop_hit",
-      "ticker": "CHYM",
-      "message": "\ud83d\udea8 STOP HIT: CHYM @ $33.43 \u2014 exit immediately (stop $34.38)",
-      "current_price": 33.43,
-      "stop_price": 34.38,
-      "ts": "2026-12-11T07:00:33.167720Z"
-    },
-    {
-      "kind": "warn_stop",
-      "ticker": "U",
-      "message": "\ud83d\udfe1 WARN_STOP \u2014 U ATR mult 2.45",
-      "alert_type": "WARN_STOP",
-      "ts": "2026-12-11T07:00:33.167720Z"
-    },
-    {
-      "kind": "warn_stop",
-      "ticker": "CHYM",
-      "message": "\ud83d\udfe1 WARN_STOP \u2014 CHYM ATR mult 1.65",
-      "alert_type": "WARN_STOP",
-      "ts": "2026-12-11T07:00:33.167720Z"
-    }
-  ]
+  "last_book_post_ts": "2026-12-11T07:13:46.337069Z",
+  "events_since_last": []
 }
