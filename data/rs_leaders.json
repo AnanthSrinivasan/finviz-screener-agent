@@ -25,8 +25,8 @@
     "trigger_dist": -2.371584699453555,
     "trigger_atr_mult": 3.4,
     "rs_rating": 91,
-    "current_status": "reacquired",
-    "last_active_date": "2026-12-02",
+    "current_status": "active",
+    "last_active_date": "2026-12-11",
     "pullback_started": null,
     "reacquired_dates": [
       "2026-09-01",
@@ -38,7 +38,7 @@
       "2026-11-06",
       "2026-12-02"
     ],
-    "days_tracked": 37
+    "days_tracked": 38
   },
   "GCT": {
     "first_triggered": "2026-09-10",
@@ -47,8 +47,8 @@
     "trigger_dist": -7.801670517149462,
     "trigger_atr_mult": 3.5,
     "rs_rating": 85,
-    "current_status": "reacquired",
-    "last_active_date": "2026-12-08",
+    "current_status": "active",
+    "last_active_date": "2026-12-11",
     "pullback_started": null,
     "reacquired_dates": [
       "2026-09-18",
@@ -60,7 +60,7 @@
       "2026-11-26",
       "2026-12-08"
     ],
-    "days_tracked": 23
+    "days_tracked": 24
   },
   "KNSA": {
     "first_triggered": "2026-10-09",
@@ -85,9 +85,9 @@
     "trigger_q": 94.0,
     "trigger_dist": -8.407079646017701,
     "trigger_atr_mult": 0.6,
-    "rs_rating": 85,
+    "rs_rating": 80,
     "current_status": "active",
-    "last_active_date": "2026-12-10",
+    "last_active_date": "2026-12-11",
     "pullback_started": null,
     "reacquired_dates": [
       "2026-10-23",
@@ -95,7 +95,7 @@
       "2026-11-24",
       "2026-12-05"
     ],
-    "days_tracked": 19
+    "days_tracked": 20
   },
   "ARX": {
     "first_triggered": "2026-10-23",
@@ -137,16 +137,17 @@
     "trigger_dist": -0.23137436372050457,
     "trigger_atr_mult": 4.3,
     "rs_rating": 94,
-    "current_status": "pulling_back",
-    "last_active_date": "2026-12-09",
-    "pullback_started": "2026-12-10",
+    "current_status": "reacquired",
+    "last_active_date": "2026-12-11",
+    "pullback_started": null,
     "reacquired_dates": [
       "2026-11-10",
       "2026-11-18",
       "2026-11-24",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-11"
     ],
-    "days_tracked": 15
+    "days_tracked": 16
   },
   "XMTR": {
     "first_triggered": "2026-11-05",
@@ -281,9 +282,9 @@
     "trigger_dist": -9.932659932659949,
     "trigger_atr_mult": 3.9,
     "rs_rating": 95,
-    "current_status": "active",
+    "current_status": "pulling_back",
     "last_active_date": "2026-12-10",
-    "pullback_started": null,
+    "pullback_started": "2026-12-11",
     "reacquired_dates": [
       "2026-11-28",
       "2026-12-05"
@@ -321,19 +322,6 @@
     ],
     "days_tracked": 5
   },
-  "ONC": {
-    "first_triggered": "2026-11-24",
-    "trigger_state": "DANGER",
-    "trigger_q": 106.0,
-    "trigger_dist": -5.031431733101033,
-    "trigger_atr_mult": 2.5,
-    "rs_rating": 70,
-    "current_status": "pulling_back",
-    "last_active_date": "2026-11-24",
-    "pullback_started": "2026-11-26",
-    "reacquired_dates": [],
-    "days_tracked": 1
-  },
   "MSGE": {
     "first_triggered": "2026-11-24",
     "trigger_state": "DANGER",
@@ -362,19 +350,6 @@
     "reacquired_dates": [],
     "days_tracked": 3
   },
-  "RYTM": {
-    "first_triggered": "2026-11-24",
-    "trigger_state": "DANGER",
-    "trigger_q": 84.0,
-    "trigger_dist": -8.346972176759415,
-    "trigger_atr_mult": 2.6,
-    "rs_rating": 64,
-    "current_status": "pulling_back",
-    "last_active_date": "2026-11-24",
-    "pullback_started": "2026-11-26",
-    "reacquired_dates": [],
-    "days_tracked": 1
-  },
   "SLDE": {
     "first_triggered": "2026-11-24",
     "trigger_state": "DANGER",
@@ -382,13 +357,13 @@
     "trigger_dist": -6.95050946142649,
     "trigger_atr_mult": 1.4,
     "rs_rating": 68,
-    "current_status": "reacquired",
-    "last_active_date": "2026-12-10",
+    "current_status": "active",
+    "last_active_date": "2026-12-11",
     "pullback_started": null,
     "reacquired_dates": [
       "2026-12-10"
     ],
-    "days_tracked": 2
+    "days_tracked": 3
   },
   "NTSK": {
     "first_triggered": "2026-11-26",
@@ -436,9 +411,9 @@
     "trigger_dist": -8.721509971509978,
     "trigger_atr_mult": 2.5,
     "rs_rating": 99,
-    "current_status": "active",
+    "current_status": "pulling_back",
     "last_active_date": "2026-12-10",
-    "pullback_started": null,
+    "pullback_started": "2026-12-11",
     "reacquired_dates": [
       "2026-12-05"
     ],
@@ -466,13 +441,13 @@
     "trigger_dist": -7.010014306151646,
     "trigger_atr_mult": 3.0,
     "rs_rating": 98,
-    "current_status": "reacquired",
-    "last_active_date": "2026-12-09",
+    "current_status": "active",
+    "last_active_date": "2026-12-11",
     "pullback_started": null,
     "reacquired_dates": [
       "2026-12-09"
     ],
-    "days_tracked": 4
+    "days_tracked": 5
   },
   "ENTG": {
     "first_triggered": "2026-12-03",
@@ -533,13 +508,13 @@
     "trigger_dist": -9.072818854548848,
     "trigger_atr_mult": 1.6,
     "rs_rating": 66,
-    "current_status": "reacquired",
-    "last_active_date": "2026-12-10",
+    "current_status": "active",
+    "last_active_date": "2026-12-11",
     "pullback_started": null,
     "reacquired_dates": [
       "2026-12-10"
     ],
-    "days_tracked": 2
+    "days_tracked": 3
   },
   "CRWD": {
     "first_triggered": "2026-12-05",
@@ -612,9 +587,35 @@
     "trigger_q": 101.0,
     "trigger_dist": -7.276507276507271,
     "trigger_atr_mult": 4.9,
-    "rs_rating": 95,
+    "rs_rating": 97,
     "current_status": "active",
-    "last_active_date": "2026-12-10",
+    "last_active_date": "2026-12-11",
+    "pullback_started": null,
+    "reacquired_dates": [],
+    "days_tracked": 2
+  },
+  "GKOS": {
+    "first_triggered": "2026-12-11",
+    "trigger_state": "RED",
+    "trigger_q": 100.0,
+    "trigger_dist": -7.813121991821359,
+    "trigger_atr_mult": 3.9,
+    "rs_rating": 92,
+    "current_status": "active",
+    "last_active_date": "2026-12-11",
+    "pullback_started": null,
+    "reacquired_dates": [],
+    "days_tracked": 1
+  },
+  "CNK": {
+    "first_triggered": "2026-12-11",
+    "trigger_state": "RED",
+    "trigger_q": 82.0,
+    "trigger_dist": -3.839692824574037,
+    "trigger_atr_mult": 0.9,
+    "rs_rating": 66,
+    "current_status": "active",
+    "last_active_date": "2026-12-11",
     "pullback_started": null,
     "reacquired_dates": [],
     "days_tracked": 1
