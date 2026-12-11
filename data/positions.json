@@ -13,7 +13,7 @@
       "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
       "status": "active",
       "highest_price_seen": 24.51,
-      "current_gain_pct": 4.38,
+      "current_gain_pct": 0.09,
       "first_entry_price": 22.35,
       "peak_gain_pct": 9.66
     },
@@ -30,7 +30,7 @@
       "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
       "status": "active",
       "highest_price_seen": 36.94,
-      "current_gain_pct": 6.19,
+      "current_gain_pct": -3.33,
       "first_entry_price": 33.69,
       "peak_gain_pct": 6.82
     },
@@ -39,33 +39,17 @@
       "shares": 100,
       "entry_price": 55.1,
       "entry_date": "2026-12-10",
-      "stop_price": 46.09,
+      "stop_price": 50.38,
       "breakeven_activated": false,
       "target1": 61.71,
       "target1_hit": false,
       "target2": 68.88,
       "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
       "status": "active",
-      "highest_price_seen": 55.1,
-      "current_gain_pct": -1.7,
-      "first_entry_price": 55.1
-    },
-    {
-      "ticker": "TNA",
-      "shares": 100,
-      "entry_price": 52.09,
-      "entry_date": "2026-12-10",
-      "stop_price": 55.09,
-      "breakeven_activated": false,
-      "target1": 58.34,
-      "target1_hit": false,
-      "target2": 65.11,
-      "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
-      "status": "active",
-      "highest_price_seen": 52.19,
-      "current_gain_pct": -0.4,
-      "first_entry_price": 52.09,
-      "peak_gain_pct": 0.19
+      "highest_price_seen": 56.1,
+      "current_gain_pct": -4.76,
+      "first_entry_price": 55.1,
+      "peak_gain_pct": 1.81
     }
   ],
   "closed_positions": [
@@ -2964,6 +2948,27 @@
       "close_price": 209.62,
       "close_source": "snaptrade_fill_retro",
       "result_pct": -6.42
+    },
+    {
+      "ticker": "TNA",
+      "shares": 100,
+      "entry_price": 52.09,
+      "entry_date": "2026-12-10",
+      "stop_price": 55.09,
+      "breakeven_activated": false,
+      "target1": 58.34,
+      "target1_hit": false,
+      "target2": 65.11,
+      "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
+      "status": "closed_external",
+      "highest_price_seen": 52.19,
+      "current_gain_pct": -0.4,
+      "first_entry_price": 52.09,
+      "peak_gain_pct": 0.19,
+      "close_date": "2026-12-11",
+      "close_price": 47.68,
+      "close_source": "snaptrade_fill",
+      "result_pct": -8.47
     }
   ]
 }
