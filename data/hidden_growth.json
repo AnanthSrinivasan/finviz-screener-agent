@@ -1,6 +1,38 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "candidates": [
+    {
+      "ticker": "NAVN",
+      "signal_score": 6,
+      "eps_yy_ttm": 65.01,
+      "eps_qq": 96.0,
+      "inst_trans": 6.16,
+      "appearances": 3,
+      "criteria": {
+        "persistence": true,
+        "eps_yy_strong": true,
+        "eps_qq_strong": true,
+        "inst_buying": true,
+        "stage2_perfect": true,
+        "ipo_lifecycle": true
+      }
+    },
+    {
+      "ticker": "HNGE",
+      "signal_score": 5,
+      "eps_yy_ttm": 137.91,
+      "eps_qq": 2935.04,
+      "inst_trans": 7.8,
+      "appearances": 2,
+      "criteria": {
+        "persistence": false,
+        "eps_yy_strong": true,
+        "eps_qq_strong": true,
+        "inst_buying": true,
+        "stage2_perfect": true,
+        "ipo_lifecycle": true
+      }
+    },
     {
       "ticker": "ALH",
       "signal_score": 4,
@@ -18,27 +50,27 @@
       }
     },
     {
-      "ticker": "BTSG",
+      "ticker": "AS",
       "signal_score": 4,
-      "eps_yy_ttm": 157.24,
-      "eps_qq": 78.38,
-      "inst_trans": 2.16,
-      "appearances": 2,
+      "eps_yy_ttm": 100.07,
+      "eps_qq": 60.1,
+      "inst_trans": 9.42,
+      "appearances": 1,
       "criteria": {
         "persistence": false,
         "eps_yy_strong": true,
         "eps_qq_strong": true,
-        "inst_buying": false,
-        "stage2_perfect": true,
+        "inst_buying": true,
+        "stage2_perfect": false,
         "ipo_lifecycle": true
       }
     },
     {
-      "ticker": "LFST",
+      "ticker": "CHYM",
       "signal_score": 4,
-      "eps_yy_ttm": 886.97,
-      "eps_qq": 1942.86,
-      "inst_trans": 12.24,
+      "eps_yy_ttm": 107.82,
+      "eps_qq": 174.76,
+      "inst_trans": 12.46,
       "appearances": 1,
       "criteria": {
         "persistence": false,
@@ -50,12 +82,92 @@
       }
     },
     {
+      "ticker": "KRMN",
+      "signal_score": 4,
+      "eps_yy_ttm": 344.74,
+      "eps_qq": 173.01,
+      "inst_trans": 17.63,
+      "appearances": 1,
+      "criteria": {
+        "persistence": false,
+        "eps_yy_strong": true,
+        "eps_qq_strong": true,
+        "inst_buying": true,
+        "stage2_perfect": false,
+        "ipo_lifecycle": true
+      }
+    },
+    {
+      "ticker": "LFST",
+      "signal_score": 4,
+      "eps_yy_ttm": 886.97,
+      "eps_qq": 1942.86,
+      "inst_trans": 12.24,
+      "appearances": 2,
+      "criteria": {
+        "persistence": false,
+        "eps_yy_strong": true,
+        "eps_qq_strong": true,
+        "inst_buying": true,
+        "stage2_perfect": true,
+        "ipo_lifecycle": false
+      }
+    },
+    {
+      "ticker": "NTSK",
+      "signal_score": 4,
+      "eps_yy_ttm": 40.09,
+      "eps_qq": 67.99,
+      "inst_trans": 4.95,
+      "appearances": 2,
+      "criteria": {
+        "persistence": false,
+        "eps_yy_strong": false,
+        "eps_qq_strong": true,
+        "inst_buying": true,
+        "stage2_perfect": true,
+        "ipo_lifecycle": true
+      }
+    },
+    {
+      "ticker": "PRCH",
+      "signal_score": 4,
+      "eps_yy_ttm": -68.81,
+      "eps_qq": 192.7,
+      "inst_trans": 3.03,
+      "appearances": 3,
+      "criteria": {
+        "persistence": true,
+        "eps_yy_strong": false,
+        "eps_qq_strong": true,
+        "inst_buying": true,
+        "stage2_perfect": true,
+        "ipo_lifecycle": false
+      }
+    },
+    {
+      "ticker": "RDDT",
+      "signal_score": 4,
+      "eps_yy_ttm": 175.5,
+      "eps_qq": 74.89,
+      "inst_trans": 7.41,
+      "appearances": 1,
+      "criteria": {
+        "persistence": false,
+        "eps_yy_strong": true,
+        "eps_qq_strong": true,
+        "inst_buying": true,
+        "stage2_perfect": false,
+        "ipo_lifecycle": true
+      }
+    },
+    {
       "ticker": "RELY",
       "signal_score": 4,
       "eps_yy_ttm": 1587.76,
       "eps_qq": 644.33,
       "inst_trans": 9.74,
-      "appearances": 1,
+      "appearances": 2,
       "criteria": {
         "persistence": false,
         "eps_yy_strong": true,
@@ -130,22 +242,6 @@
       }
     },
     {
-      "ticker": "PRCH",
-      "signal_score": 3,
-      "eps_yy_ttm": -68.81,
-      "eps_qq": 192.7,
-      "inst_trans": 3.03,
-      "appearances": 2,
-      "criteria": {
-        "persistence": false,
-        "eps_yy_strong": false,
-        "eps_qq_strong": true,
-        "inst_buying": true,
-        "stage2_perfect": true,
-        "ipo_lifecycle": false
-      }
-    },
-    {
       "ticker": "RAL",
       "signal_score": 3,
       "eps_yy_ttm": 0.0,
@@ -162,12 +258,28 @@
       }
     },
     {
-      "ticker": "XNCR",
+      "ticker": "U",
       "signal_score": 3,
-      "eps_yy_ttm": 11.51,
-      "eps_qq": 721.36,
-      "inst_trans": 6.02,
+      "eps_yy_ttm": 24.19,
+      "eps_qq": 182.87,
+      "inst_trans": 5.07,
       "appearances": 2,
+      "criteria": {
+        "persistence": false,
+        "eps_yy_strong": false,
+        "eps_qq_strong": true,
+        "inst_buying": true,
+        "stage2_perfect": true,
+        "ipo_lifecycle": false
+      }
+    },
+    {
+      "ticker": "UPBD",
+      "signal_score": 3,
+      "eps_yy_ttm": 27.18,
+      "eps_qq": 159.78,
+      "inst_trans": 3.9,
+      "appearances": 1,
       "criteria": {
         "persistence": false,
         "eps_yy_strong": false,
