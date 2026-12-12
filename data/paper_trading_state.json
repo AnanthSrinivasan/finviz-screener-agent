@@ -1,11 +1,11 @@
 {
   "consecutive_wins": 0,
-  "consecutive_losses": 2,
+  "consecutive_losses": 3,
   "total_wins": 6,
-  "total_losses": 7,
-  "current_sizing_mode": "reduced",
+  "total_losses": 8,
+  "current_sizing_mode": "suspended",
   "sizing_override": null,
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-12",
   "recent_trades": [
     {
       "ticker": "MRVL",
@@ -156,6 +156,14 @@
       "result": "loss",
       "result_pct": -4.98,
       "date": "2026-12-09",
+      "side": "SELL",
+      "source": "fill"
+    },
+    {
+      "ticker": "EQH",
+      "result": "loss",
+      "result_pct": -14.02,
+      "date": "2026-12-12",
       "side": "SELL",
       "source": "fill"
     }
