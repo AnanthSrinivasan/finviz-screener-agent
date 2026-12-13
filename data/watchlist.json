@@ -12310,7 +12310,10 @@
     "QNT",
     "LSCC",
     "SANA",
-    "EROC"
+    "EROC",
+    "XTND",
+    "BLSH",
+    "AVAV"
   ],
   "auto_promoted": [
     {
@@ -14626,6 +14629,24 @@
     {
       "ticker": "EROC",
       "added": "2026-12-05",
+      "days_seen": 3,
+      "screens": 3
+    },
+    {
+      "ticker": "XTND",
+      "added": "2026-12-13",
+      "days_seen": 5,
+      "screens": 3
+    },
+    {
+      "ticker": "BLSH",
+      "added": "2026-12-13",
+      "days_seen": 5,
+      "screens": 3
+    },
+    {
+      "ticker": "AVAV",
+      "added": "2026-12-13",
       "days_seen": 3,
       "screens": 3
     }
