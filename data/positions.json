@@ -5,7 +5,7 @@
       "shares": 200,
       "entry_price": 22.35,
       "entry_date": "2026-11-25",
-      "stop_price": 22.83,
+      "stop_price": 22.87,
       "breakeven_activated": false,
       "target1": 25.7,
       "target1_hit": false,
@@ -13,7 +13,7 @@
       "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
       "status": "active",
       "highest_price_seen": 24.51,
-      "current_gain_pct": -0.76,
+      "current_gain_pct": 0.27,
       "first_entry_price": 22.35,
       "peak_gain_pct": 9.66
     },
@@ -30,26 +30,9 @@
       "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
       "status": "active",
       "highest_price_seen": 36.94,
-      "current_gain_pct": -3.61,
+      "current_gain_pct": -2.17,
       "first_entry_price": 33.69,
       "peak_gain_pct": 6.82
-    },
-    {
-      "ticker": "U",
-      "shares": 100,
-      "entry_price": 55.1,
-      "entry_date": "2026-12-10",
-      "stop_price": 50.6,
-      "breakeven_activated": false,
-      "target1": 61.71,
-      "target1_hit": false,
-      "target2": 68.88,
-      "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
-      "status": "active",
-      "highest_price_seen": 56.1,
-      "current_gain_pct": -13.38,
-      "first_entry_price": 55.1,
-      "peak_gain_pct": 1.81
     },
     {
       "ticker": "TNA",
@@ -64,9 +47,26 @@
       "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
       "status": "active",
       "highest_price_seen": 46.12,
-      "current_gain_pct": 0.14,
+      "current_gain_pct": 2.3,
       "first_entry_price": 43.5,
       "peak_gain_pct": 6.02
+    },
+    {
+      "ticker": "FROG",
+      "shares": 50,
+      "entry_price": 105.0,
+      "entry_date": "2026-12-16",
+      "stop_price": 102.83,
+      "breakeven_activated": false,
+      "target1": 117.6,
+      "target1_hit": false,
+      "target2": 131.25,
+      "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
+      "status": "active",
+      "highest_price_seen": 112.16,
+      "current_gain_pct": 6.16,
+      "first_entry_price": 105.0,
+      "peak_gain_pct": 6.82
     }
   ],
   "closed_positions": [
@@ -2986,6 +2986,27 @@
       "close_price": 47.68,
       "close_source": "snaptrade_fill",
       "result_pct": -8.47
+    },
+    {
+      "ticker": "U",
+      "shares": 100,
+      "entry_price": 55.1,
+      "entry_date": "2026-12-10",
+      "stop_price": 50.6,
+      "breakeven_activated": false,
+      "target1": 61.71,
+      "target1_hit": false,
+      "target2": 68.88,
+      "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
+      "status": "closed_external",
+      "highest_price_seen": 56.1,
+      "current_gain_pct": -13.38,
+      "first_entry_price": 55.1,
+      "peak_gain_pct": 1.81,
+      "close_date": "2026-12-16",
+      "close_price": 49.2,
+      "close_source": "snaptrade_fill",
+      "result_pct": -10.7
     }
   ]
 }

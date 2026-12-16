@@ -1,11 +1,11 @@
 {
   "consecutive_wins": 0,
-  "consecutive_losses": 3,
+  "consecutive_losses": 4,
   "total_wins": 6,
-  "total_losses": 8,
+  "total_losses": 9,
   "current_sizing_mode": "suspended",
   "sizing_override": null,
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-16",
   "recent_trades": [
     {
       "ticker": "MRVL",
@@ -164,6 +164,22 @@
       "result": "loss",
       "result_pct": -14.02,
       "date": "2026-12-12",
+      "side": "SELL",
+      "source": "fill"
+    },
+    {
+      "ticker": "EXPD",
+      "result": "loss",
+      "result_pct": -2.88,
+      "date": "2026-12-16",
+      "side": "SELL",
+      "source": "fill"
+    },
+    {
+      "ticker": "MSGE",
+      "result": "neutral",
+      "result_pct": 0.01,
+      "date": "2026-12-16",
       "side": "SELL",
       "source": "fill"
     }
