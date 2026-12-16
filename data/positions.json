@@ -13,7 +13,7 @@
       "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
       "status": "active",
       "highest_price_seen": 24.51,
-      "current_gain_pct": 0.04,
+      "current_gain_pct": -0.76,
       "first_entry_price": 22.35,
       "peak_gain_pct": 9.66
     },
@@ -30,7 +30,7 @@
       "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
       "status": "active",
       "highest_price_seen": 36.94,
-      "current_gain_pct": -2.7,
+      "current_gain_pct": -3.61,
       "first_entry_price": 33.69,
       "peak_gain_pct": 6.82
     },
@@ -47,9 +47,26 @@
       "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
       "status": "active",
       "highest_price_seen": 56.1,
-      "current_gain_pct": -9.93,
+      "current_gain_pct": -13.38,
       "first_entry_price": 55.1,
       "peak_gain_pct": 1.81
+    },
+    {
+      "ticker": "TNA",
+      "shares": 100,
+      "entry_price": 43.5,
+      "entry_date": "2026-12-16",
+      "stop_price": 54.0,
+      "breakeven_activated": false,
+      "target1": 48.72,
+      "target1_hit": false,
+      "target2": 54.38,
+      "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
+      "status": "active",
+      "highest_price_seen": 46.12,
+      "current_gain_pct": 0.14,
+      "first_entry_price": 43.5,
+      "peak_gain_pct": 6.02
     }
   ],
   "closed_positions": [
