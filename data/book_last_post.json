@@ -1,4 +1,20 @@
 {
   "last_book_post_ts": "2026-12-17T18:27:58.033163Z",
-  "events_since_last": []
+  "events_since_last": [
+    {
+      "kind": "stop_hit",
+      "ticker": "TNA",
+      "message": "\ud83d\udea8 STOP HIT: TNA @ $47.52 \u2014 exit immediately (stop $54.00)",
+      "current_price": 47.52,
+      "stop_price": 54.0,
+      "ts": "2026-12-17T18:52:23.846132Z"
+    },
+    {
+      "kind": "exit_atr",
+      "ticker": "TNA",
+      "message": "\ud83d\udd34 EXIT_ATR \u2014 TNA ATR mult -1.86, P&L $+402",
+      "alert_type": "EXIT_ATR",
+      "ts": "2026-12-17T18:52:23.846132Z"
+    }
+  ]
 }
