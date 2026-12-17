@@ -13,7 +13,7 @@
       "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
       "status": "active",
       "highest_price_seen": 36.94,
-      "current_gain_pct": -1.07,
+      "current_gain_pct": -2.23,
       "first_entry_price": 33.69,
       "peak_gain_pct": 6.82
     },
@@ -50,6 +50,22 @@
       "current_gain_pct": 12.65,
       "first_entry_price": 105.0,
       "peak_gain_pct": 13.12
+    },
+    {
+      "ticker": "SN",
+      "shares": 50,
+      "entry_price": 249.5,
+      "entry_date": "2026-12-17",
+      "stop_price": 220.58,
+      "breakeven_activated": false,
+      "target1": 286.92,
+      "target1_hit": false,
+      "target2": 324.35,
+      "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
+      "status": "active",
+      "highest_price_seen": 249.5,
+      "current_gain_pct": -0.5,
+      "first_entry_price": 249.5
     }
   ],
   "closed_positions": [
