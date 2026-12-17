@@ -1,21 +1,12 @@
 {
   "consecutive_wins": 0,
-  "consecutive_losses": 3,
+  "consecutive_losses": 4,
   "total_wins": 46,
-  "total_losses": 76,
+  "total_losses": 77,
   "current_sizing_mode": "suspended",
   "sizing_override": null,
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "recent_trades": [
-    {
-      "ticker": "XBI",
-      "result": "loss",
-      "result_pct": -1.71,
-      "date": "2026-09-03",
-      "side": "SELL",
-      "source": "auto_detected",
-      "profit_loss_usd": -214.0
-    },
     {
       "ticker": "HPE",
       "result": "loss",
@@ -276,6 +267,15 @@
       "side": "SELL",
       "source": "auto_detected",
       "profit_loss_usd": -589.81
+    },
+    {
+      "ticker": "FLYW",
+      "result": "loss",
+      "result_pct": -1.23,
+      "date": "2026-12-17",
+      "side": "SELL",
+      "source": "auto_detected",
+      "profit_loss_usd": -55.0
     }
   ],
   "market_state": "RED",

@@ -1,23 +1,6 @@
 {
   "open_positions": [
     {
-      "ticker": "FLYW",
-      "shares": 200,
-      "entry_price": 22.35,
-      "entry_date": "2026-11-25",
-      "stop_price": 22.87,
-      "breakeven_activated": false,
-      "target1": 25.7,
-      "target1_hit": false,
-      "target2": 29.06,
-      "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
-      "status": "active",
-      "highest_price_seen": 24.51,
-      "current_gain_pct": 0.27,
-      "first_entry_price": 22.35,
-      "peak_gain_pct": 9.66
-    },
-    {
       "ticker": "CHYM",
       "shares": 250,
       "entry_price": 34.58,
@@ -30,7 +13,7 @@
       "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
       "status": "active",
       "highest_price_seen": 36.94,
-      "current_gain_pct": -2.17,
+      "current_gain_pct": -0.81,
       "first_entry_price": 33.69,
       "peak_gain_pct": 6.82
     },
@@ -46,27 +29,27 @@
       "target2": 54.38,
       "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
       "status": "active",
-      "highest_price_seen": 46.12,
-      "current_gain_pct": 2.3,
+      "highest_price_seen": 47.65,
+      "current_gain_pct": 9.54,
       "first_entry_price": 43.5,
-      "peak_gain_pct": 6.02
+      "peak_gain_pct": 9.54
     },
     {
       "ticker": "FROG",
       "shares": 50,
       "entry_price": 105.0,
       "entry_date": "2026-12-16",
-      "stop_price": 102.83,
+      "stop_price": 105.14,
       "breakeven_activated": false,
       "target1": 117.6,
       "target1_hit": false,
       "target2": 131.25,
       "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
       "status": "active",
-      "highest_price_seen": 112.16,
-      "current_gain_pct": 6.16,
+      "highest_price_seen": 116.89,
+      "current_gain_pct": 11.32,
       "first_entry_price": 105.0,
-      "peak_gain_pct": 6.82
+      "peak_gain_pct": 11.32
     }
   ],
   "closed_positions": [
@@ -3007,6 +2990,27 @@
       "close_price": 49.2,
       "close_source": "snaptrade_fill",
       "result_pct": -10.7
+    },
+    {
+      "ticker": "FLYW",
+      "shares": 200,
+      "entry_price": 22.35,
+      "entry_date": "2026-11-25",
+      "stop_price": 22.87,
+      "breakeven_activated": false,
+      "target1": 25.7,
+      "target1_hit": false,
+      "target2": 29.06,
+      "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
+      "status": "closed_external",
+      "highest_price_seen": 24.51,
+      "current_gain_pct": 0.27,
+      "first_entry_price": 22.35,
+      "peak_gain_pct": 9.66,
+      "close_date": "2026-12-17",
+      "close_price": 22.07,
+      "close_source": "live_quote",
+      "result_pct": -1.23
     }
   ]
 }
