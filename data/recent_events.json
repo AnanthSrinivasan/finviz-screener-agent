@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-18T18:09:31.189860Z",
+  "updated": "2026-12-18T23:58:06.610935Z",
   "events": [
-    {
-      "ts": "2026-12-01T04:51:36.876980Z",
-      "date": "2026-12-01",
-      "category": "peel_signal",
-      "title": "FLYW peel signal \u2014 ATR mult 4.75x",
-      "severity": "med"
-    },
     {
       "ts": "2026-12-01T07:52:11.411033Z",
       "date": "2026-12-01",
@@ -349,6 +342,13 @@
       "date": "2026-12-18",
       "category": "retro_patch",
       "title": "FLYW fill patched -1.2% \u2192 -1.5%",
+      "severity": "med"
+    },
+    {
+      "ts": "2026-12-18T23:58:06.610935Z",
+      "date": "2026-12-18",
+      "category": "market_state",
+      "title": "Market: THRUST \u2192 CAUTION",
       "severity": "med"
     }
   ]
