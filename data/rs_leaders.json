@@ -26,8 +26,8 @@
     "trigger_dist": -2.371584699453555,
     "trigger_atr_mult": 3.4,
     "rs_rating": 84,
-    "current_status": "reacquired",
-    "last_active_date": "2026-12-16",
+    "current_status": "active",
+    "last_active_date": "2026-12-19",
     "pullback_started": null,
     "reacquired_dates": [
       "2026-09-01",
@@ -40,7 +40,7 @@
       "2026-12-02",
       "2026-12-16"
     ],
-    "days_tracked": 39
+    "days_tracked": 40
   },
   "GCT": {
     "first_triggered": "2026-09-10",
@@ -49,9 +49,9 @@
     "trigger_dist": -7.801670517149462,
     "trigger_atr_mult": 3.5,
     "rs_rating": 77,
-    "current_status": "active",
+    "current_status": "pulling_back",
     "last_active_date": "2026-12-18",
-    "pullback_started": null,
+    "pullback_started": "2026-12-19",
     "reacquired_dates": [
       "2026-09-18",
       "2026-09-25",
@@ -72,8 +72,8 @@
     "trigger_dist": -5.051844707017117,
     "trigger_atr_mult": 0.5,
     "rs_rating": 88,
-    "current_status": "reacquired",
-    "last_active_date": "2026-12-16",
+    "current_status": "active",
+    "last_active_date": "2026-12-19",
     "pullback_started": null,
     "reacquired_dates": [
       "2026-10-17",
@@ -81,7 +81,7 @@
       "2026-11-11",
       "2026-12-16"
     ],
-    "days_tracked": 15
+    "days_tracked": 16
   },
   "LFST": {
     "first_triggered": "2026-10-10",
@@ -163,15 +163,15 @@
     "trigger_dist": -8.949152542372873,
     "trigger_atr_mult": 2.5,
     "rs_rating": 64,
-    "current_status": "reacquired",
-    "last_active_date": "2026-12-17",
+    "current_status": "active",
+    "last_active_date": "2026-12-19",
     "pullback_started": null,
     "reacquired_dates": [
       "2026-11-19",
       "2026-12-05",
       "2026-12-17"
     ],
-    "days_tracked": 8
+    "days_tracked": 9
   },
   "RGA": {
     "first_triggered": "2026-11-10",
@@ -197,14 +197,14 @@
     "trigger_atr_mult": 3.9,
     "rs_rating": 95,
     "current_status": "active",
-    "last_active_date": "2026-12-18",
+    "last_active_date": "2026-12-19",
     "pullback_started": null,
     "reacquired_dates": [
       "2026-11-28",
       "2026-12-05",
       "2026-12-12"
     ],
-    "days_tracked": 11
+    "days_tracked": 12
   },
   "SN": {
     "first_triggered": "2026-11-20",
@@ -213,9 +213,9 @@
     "trigger_dist": -6.8568482557140324,
     "trigger_atr_mult": 3.0,
     "rs_rating": 82,
-    "current_status": "active",
+    "current_status": "pulling_back",
     "last_active_date": "2026-12-18",
-    "pullback_started": null,
+    "pullback_started": "2026-12-19",
     "reacquired_dates": [
       "2026-11-26",
       "2026-12-16"
@@ -245,14 +245,14 @@
     "trigger_dist": -6.95050946142649,
     "trigger_atr_mult": 1.4,
     "rs_rating": 66,
-    "current_status": "reacquired",
-    "last_active_date": "2026-12-16",
+    "current_status": "active",
+    "last_active_date": "2026-12-19",
     "pullback_started": null,
     "reacquired_dates": [
       "2026-12-10",
       "2026-12-16"
     ],
-    "days_tracked": 4
+    "days_tracked": 5
   },
   "NAVN": {
     "first_triggered": "2026-11-28",
@@ -261,9 +261,9 @@
     "trigger_dist": -8.678756476683935,
     "trigger_atr_mult": 3.0,
     "rs_rating": 81,
-    "current_status": "active",
+    "current_status": "pulling_back",
     "last_active_date": "2026-12-18",
-    "pullback_started": null,
+    "pullback_started": "2026-12-19",
     "reacquired_dates": [
       "2026-12-16"
     ],
@@ -291,14 +291,14 @@
     "trigger_dist": -8.590659912566789,
     "trigger_atr_mult": 1.3,
     "rs_rating": 79,
-    "current_status": "reacquired",
-    "last_active_date": "2026-12-17",
+    "current_status": "active",
+    "last_active_date": "2026-12-19",
     "pullback_started": null,
     "reacquired_dates": [
       "2026-12-05",
       "2026-12-17"
     ],
-    "days_tracked": 4
+    "days_tracked": 5
   },
   "CDNA": {
     "first_triggered": "2026-12-02",
@@ -307,9 +307,9 @@
     "trigger_dist": -7.010014306151646,
     "trigger_atr_mult": 3.0,
     "rs_rating": 97,
-    "current_status": "active",
+    "current_status": "pulling_back",
     "last_active_date": "2026-12-18",
-    "pullback_started": null,
+    "pullback_started": "2026-12-19",
     "reacquired_dates": [
       "2026-12-09",
       "2026-12-17"
@@ -336,13 +336,13 @@
     "trigger_dist": -6.913205464330064,
     "trigger_atr_mult": 1.1,
     "rs_rating": 75,
-    "current_status": "reacquired",
-    "last_active_date": "2026-12-18",
+    "current_status": "active",
+    "last_active_date": "2026-12-19",
     "pullback_started": null,
     "reacquired_dates": [
       "2026-12-18"
     ],
-    "days_tracked": 2
+    "days_tracked": 3
   },
   "RAL": {
     "first_triggered": "2026-12-03",
@@ -351,13 +351,13 @@
     "trigger_dist": 1.0993091193592264,
     "trigger_atr_mult": 2.2,
     "rs_rating": 62,
-    "current_status": "reacquired",
-    "last_active_date": "2026-12-18",
+    "current_status": "active",
+    "last_active_date": "2026-12-19",
     "pullback_started": null,
     "reacquired_dates": [
       "2026-12-18"
     ],
-    "days_tracked": 2
+    "days_tracked": 3
   },
   "OKTA": {
     "first_triggered": "2026-12-03",
@@ -379,14 +379,14 @@
     "trigger_dist": -9.072818854548848,
     "trigger_atr_mult": 1.6,
     "rs_rating": 73,
-    "current_status": "reacquired",
-    "last_active_date": "2026-12-18",
+    "current_status": "active",
+    "last_active_date": "2026-12-19",
     "pullback_started": null,
     "reacquired_dates": [
       "2026-12-10",
       "2026-12-18"
     ],
-    "days_tracked": 5
+    "days_tracked": 6
   },
   "CRWD": {
     "first_triggered": "2026-12-05",
@@ -463,13 +463,13 @@
     "trigger_dist": -7.276507276507271,
     "trigger_atr_mult": 4.9,
     "rs_rating": 95,
-    "current_status": "reacquired",
-    "last_active_date": "2026-12-18",
+    "current_status": "active",
+    "last_active_date": "2026-12-19",
     "pullback_started": null,
     "reacquired_dates": [
       "2026-12-18"
     ],
-    "days_tracked": 3
+    "days_tracked": 4
   },
   "GKOS": {
     "first_triggered": "2026-12-11",
@@ -506,13 +506,13 @@
     "trigger_dist": -9.125475285171092,
     "trigger_atr_mult": 4.5,
     "rs_rating": 88,
-    "current_status": "reacquired",
-    "last_active_date": "2026-12-17",
+    "current_status": "active",
+    "last_active_date": "2026-12-19",
     "pullback_started": null,
     "reacquired_dates": [
       "2026-12-17"
     ],
-    "days_tracked": 2
+    "days_tracked": 3
   },
   "ETON": {
     "first_triggered": "2026-12-16",
@@ -521,9 +521,9 @@
     "trigger_dist": -7.63831544178365,
     "trigger_atr_mult": 2.4,
     "rs_rating": 95,
-    "current_status": "active",
+    "current_status": "pulling_back",
     "last_active_date": "2026-12-18",
-    "pullback_started": null,
+    "pullback_started": "2026-12-19",
     "reacquired_dates": [],
     "days_tracked": 3
   },
@@ -534,9 +534,9 @@
     "trigger_dist": -8.518831595754662,
     "trigger_atr_mult": 1.8,
     "rs_rating": 62,
-    "current_status": "active",
+    "current_status": "pulling_back",
     "last_active_date": "2026-12-18",
-    "pullback_started": null,
+    "pullback_started": "2026-12-19",
     "reacquired_dates": [],
     "days_tracked": 1
   },
@@ -547,9 +547,9 @@
     "trigger_dist": -8.607142857142858,
     "trigger_atr_mult": 1.8,
     "rs_rating": 74,
-    "current_status": "active",
+    "current_status": "pulling_back",
     "last_active_date": "2026-12-18",
-    "pullback_started": null,
+    "pullback_started": "2026-12-19",
     "reacquired_dates": [],
     "days_tracked": 1
   },
@@ -560,9 +560,9 @@
     "trigger_dist": -8.953482473494656,
     "trigger_atr_mult": 2.9,
     "rs_rating": 81,
-    "current_status": "active",
+    "current_status": "pulling_back",
     "last_active_date": "2026-12-18",
-    "pullback_started": null,
+    "pullback_started": "2026-12-19",
     "reacquired_dates": [],
     "days_tracked": 1
   }

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "candidates": [
     {
       "ticker": "HNGE",
@@ -34,6 +34,22 @@
       }
     },
     {
+      "ticker": "BTSG",
+      "signal_score": 5,
+      "eps_yy_ttm": 157.24,
+      "eps_qq": 78.38,
+      "inst_trans": 2.35,
+      "appearances": 3,
+      "criteria": {
+        "persistence": true,
+        "eps_yy_strong": true,
+        "eps_qq_strong": true,
+        "inst_buying": false,
+        "stage2_perfect": true,
+        "ipo_lifecycle": true
+      }
+    },
+    {
       "ticker": "NTSK",
       "signal_score": 5,
       "eps_yy_ttm": 40.09,
@@ -46,22 +62,6 @@
         "eps_qq_strong": true,
         "inst_buying": true,
         "stage2_perfect": true,
-        "ipo_lifecycle": true
-      }
-    },
-    {
-      "ticker": "ALAB",
-      "signal_score": 4,
-      "eps_yy_ttm": 122.63,
-      "eps_qq": 97.03,
-      "inst_trans": -1.24,
-      "appearances": 3,
-      "criteria": {
-        "persistence": true,
-        "eps_yy_strong": true,
-        "eps_qq_strong": true,
-        "inst_buying": false,
-        "stage2_perfect": false,
         "ipo_lifecycle": true
       }
     },
@@ -82,33 +82,33 @@
       }
     },
     {
-      "ticker": "BTSG",
+      "ticker": "AXGN",
       "signal_score": 4,
-      "eps_yy_ttm": 157.24,
-      "eps_qq": 78.38,
-      "inst_trans": 2.35,
-      "appearances": 2,
-      "criteria": {
-        "persistence": false,
-        "eps_yy_strong": true,
-        "eps_qq_strong": true,
-        "inst_buying": false,
-        "stage2_perfect": true,
-        "ipo_lifecycle": true
-      }
-    },
-    {
-      "ticker": "CDNA",
-      "signal_score": 4,
-      "eps_yy_ttm": 91.53,
-      "eps_qq": 1024.68,
-      "inst_trans": -2.21,
+      "eps_yy_ttm": -1274.47,
+      "eps_qq": 163.19,
+      "inst_trans": 8.38,
       "appearances": 3,
       "criteria": {
         "persistence": true,
-        "eps_yy_strong": true,
+        "eps_yy_strong": false,
         "eps_qq_strong": true,
-        "inst_buying": false,
+        "inst_buying": true,
+        "stage2_perfect": true,
+        "ipo_lifecycle": false
+      }
+    },
+    {
+      "ticker": "CHPT",
+      "signal_score": 4,
+      "eps_yy_ttm": 44.06,
+      "eps_qq": 60.06,
+      "inst_trans": 30.52,
+      "appearances": 3,
+      "criteria": {
+        "persistence": true,
+        "eps_yy_strong": false,
+        "eps_qq_strong": true,
+        "inst_buying": true,
         "stage2_perfect": true,
         "ipo_lifecycle": false
       }
@@ -119,12 +119,28 @@
       "eps_yy_ttm": 806.82,
       "eps_qq": 1580.03,
       "inst_trans": 9.43,
-      "appearances": 2,
+      "appearances": 1,
       "criteria": {
         "persistence": false,
         "eps_yy_strong": true,
         "eps_qq_strong": true,
         "inst_buying": true,
+        "stage2_perfect": true,
+        "ipo_lifecycle": false
+      }
+    },
+    {
+      "ticker": "FROG",
+      "signal_score": 4,
+      "eps_yy_ttm": 74.5,
+      "eps_qq": 136.12,
+      "inst_trans": -4.89,
+      "appearances": 3,
+      "criteria": {
+        "persistence": true,
+        "eps_yy_strong": true,
+        "eps_qq_strong": true,
+        "inst_buying": false,
         "stage2_perfect": true,
         "ipo_lifecycle": false
       }
@@ -146,19 +162,19 @@
       }
     },
     {
-      "ticker": "LSCC",
+      "ticker": "RBRK",
       "signal_score": 4,
-      "eps_yy_ttm": 63.92,
-      "eps_qq": 285.64,
-      "inst_trans": 5.55,
+      "eps_yy_ttm": 40.11,
+      "eps_qq": 27.22,
+      "inst_trans": 4.74,
       "appearances": 3,
       "criteria": {
         "persistence": true,
-        "eps_yy_strong": true,
-        "eps_qq_strong": true,
+        "eps_yy_strong": false,
+        "eps_qq_strong": false,
         "inst_buying": true,
-        "stage2_perfect": false,
-        "ipo_lifecycle": false
+        "stage2_perfect": true,
+        "ipo_lifecycle": true
       }
     },
     {
@@ -194,75 +210,11 @@
       }
     },
     {
-      "ticker": "AGLT",
+      "ticker": "BLSH",
       "signal_score": 3,
       "eps_yy_ttm": 0.0,
-      "eps_qq": 327450.0,
-      "inst_trans": 3.78,
-      "appearances": 3,
-      "criteria": {
-        "persistence": true,
-        "eps_yy_strong": false,
-        "eps_qq_strong": true,
-        "inst_buying": true,
-        "stage2_perfect": false,
-        "ipo_lifecycle": false
-      }
-    },
-    {
-      "ticker": "AXGN",
-      "signal_score": 3,
-      "eps_yy_ttm": -1274.47,
-      "eps_qq": 163.19,
-      "inst_trans": 8.38,
-      "appearances": 2,
-      "criteria": {
-        "persistence": false,
-        "eps_yy_strong": false,
-        "eps_qq_strong": true,
-        "inst_buying": true,
-        "stage2_perfect": true,
-        "ipo_lifecycle": false
-      }
-    },
-    {
-      "ticker": "CHPT",
-      "signal_score": 3,
-      "eps_yy_ttm": 44.06,
-      "eps_qq": 60.06,
-      "inst_trans": 30.52,
-      "appearances": 2,
-      "criteria": {
-        "persistence": false,
-        "eps_yy_strong": false,
-        "eps_qq_strong": true,
-        "inst_buying": true,
-        "stage2_perfect": true,
-        "ipo_lifecycle": false
-      }
-    },
-    {
-      "ticker": "CMPS",
-      "signal_score": 3,
-      "eps_yy_ttm": 16.03,
-      "eps_qq": 78.32,
-      "inst_trans": 7.27,
-      "appearances": 3,
-      "criteria": {
-        "persistence": true,
-        "eps_yy_strong": false,
-        "eps_qq_strong": true,
-        "inst_buying": true,
-        "stage2_perfect": false,
-        "ipo_lifecycle": false
-      }
-    },
-    {
-      "ticker": "FIGR",
-      "signal_score": 3,
-      "eps_yy_ttm": 0.0,
-      "eps_qq": 75.41,
-      "inst_trans": 12.22,
+      "eps_qq": 2615.99,
+      "inst_trans": 7.42,
       "appearances": 1,
       "criteria": {
         "persistence": false,
@@ -306,6 +258,22 @@
       }
     },
     {
+      "ticker": "INFQ",
+      "signal_score": 3,
+      "eps_yy_ttm": 0.0,
+      "eps_qq": 86.37,
+      "inst_trans": 10.05,
+      "appearances": 1,
+      "criteria": {
+        "persistence": false,
+        "eps_yy_strong": false,
+        "eps_qq_strong": true,
+        "inst_buying": true,
+        "stage2_perfect": false,
+        "ipo_lifecycle": true
+      }
+    },
+    {
       "ticker": "MIR",
       "signal_score": 3,
       "eps_yy_ttm": -2.62,
@@ -338,28 +306,12 @@
       }
     },
     {
-      "ticker": "QMCO",
-      "signal_score": 3,
-      "eps_yy_ttm": 48.79,
-      "eps_qq": 67.39,
-      "inst_trans": 17.09,
-      "appearances": 2,
-      "criteria": {
-        "persistence": false,
-        "eps_yy_strong": false,
-        "eps_qq_strong": true,
-        "inst_buying": true,
-        "stage2_perfect": true,
-        "ipo_lifecycle": false
-      }
-    },
-    {
       "ticker": "RAL",
       "signal_score": 3,
       "eps_yy_ttm": 0.0,
       "eps_qq": 116.37,
       "inst_trans": -2.24,
-      "appearances": 1,
+      "appearances": 2,
       "criteria": {
         "persistence": false,
         "eps_yy_strong": false,
@@ -367,6 +319,22 @@
         "inst_buying": false,
         "stage2_perfect": true,
         "ipo_lifecycle": true
+      }
+    },
+    {
+      "ticker": "RXO",
+      "signal_score": 3,
+      "eps_yy_ttm": -17.69,
+      "eps_qq": 120.96,
+      "inst_trans": -8.28,
+      "appearances": 3,
+      "criteria": {
+        "persistence": true,
+        "eps_yy_strong": false,
+        "eps_qq_strong": true,
+        "inst_buying": false,
+        "stage2_perfect": true,
+        "ipo_lifecycle": false
       }
     },
     {
@@ -386,34 +354,34 @@
       }
     },
     {
-      "ticker": "UPBD",
+      "ticker": "TEM",
       "signal_score": 3,
-      "eps_yy_ttm": 27.18,
-      "eps_qq": 159.78,
-      "inst_trans": 3.94,
+      "eps_yy_ttm": 10.59,
+      "eps_qq": 82.09,
+      "inst_trans": 2.33,
       "appearances": 1,
       "criteria": {
         "persistence": false,
         "eps_yy_strong": false,
         "eps_qq_strong": true,
-        "inst_buying": true,
+        "inst_buying": false,
         "stage2_perfect": true,
-        "ipo_lifecycle": false
+        "ipo_lifecycle": true
       }
     },
     {
-      "ticker": "XNCR",
+      "ticker": "XNDU",
       "signal_score": 3,
-      "eps_yy_ttm": 11.51,
-      "eps_qq": 721.36,
-      "inst_trans": 6.02,
-      "appearances": 2,
+      "eps_yy_ttm": 0.0,
+      "eps_qq": 70.96,
+      "inst_trans": 7.2,
+      "appearances": 3,
       "criteria": {
-        "persistence": false,
+        "persistence": true,
         "eps_yy_strong": false,
         "eps_qq_strong": true,
         "inst_buying": true,
-        "stage2_perfect": true,
+        "stage2_perfect": false,
         "ipo_lifecycle": false
       }
     },
