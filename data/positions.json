@@ -13,7 +13,7 @@
       "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
       "status": "active",
       "highest_price_seen": 36.94,
-      "current_gain_pct": -2.23,
+      "current_gain_pct": -1.55,
       "first_entry_price": 33.69,
       "peak_gain_pct": 6.82
     },
@@ -25,47 +25,65 @@
       "stop_price": 54.0,
       "breakeven_activated": false,
       "target1": 48.72,
-      "target1_hit": false,
+      "target1_hit": true,
       "target2": 54.38,
       "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
       "status": "active",
-      "highest_price_seen": 47.77,
-      "current_gain_pct": 9.82,
+      "highest_price_seen": 49.5,
+      "current_gain_pct": 12.23,
       "first_entry_price": 43.5,
-      "peak_gain_pct": 9.82
+      "peak_gain_pct": 13.79
     },
     {
       "ticker": "FROG",
       "shares": 50,
       "entry_price": 105.0,
       "entry_date": "2026-12-16",
-      "stop_price": 106.84,
+      "stop_price": 112.41,
       "breakeven_activated": false,
       "target1": 117.6,
       "target1_hit": true,
       "target2": 131.25,
       "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
       "status": "active",
-      "highest_price_seen": 118.78,
-      "current_gain_pct": 12.65,
+      "highest_price_seen": 124.11,
+      "current_gain_pct": 14.95,
       "first_entry_price": 105.0,
-      "peak_gain_pct": 13.12
+      "peak_gain_pct": 18.2
     },
     {
       "ticker": "SN",
       "shares": 50,
       "entry_price": 249.5,
       "entry_date": "2026-12-17",
-      "stop_price": 220.58,
+      "stop_price": 235.11,
       "breakeven_activated": false,
       "target1": 286.92,
       "target1_hit": false,
       "target2": 324.35,
       "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
       "status": "active",
-      "highest_price_seen": 249.5,
-      "current_gain_pct": -0.5,
-      "first_entry_price": 249.5
+      "highest_price_seen": 252.71,
+      "current_gain_pct": 0.5,
+      "first_entry_price": 249.5,
+      "peak_gain_pct": 1.29
+    },
+    {
+      "ticker": "OKTA",
+      "shares": 70,
+      "entry_price": 218.19,
+      "entry_date": "2026-12-18",
+      "stop_price": 202.86,
+      "breakeven_activated": false,
+      "target1": 244.37,
+      "target1_hit": false,
+      "target2": 272.74,
+      "thesis": "Auto-detected from SnapTrade \u2014 update thesis via workflow_dispatch",
+      "status": "active",
+      "highest_price_seen": 228.9,
+      "current_gain_pct": 2.11,
+      "first_entry_price": 218.19,
+      "peak_gain_pct": 4.91
     }
   ],
   "closed_positions": [
@@ -3024,9 +3042,9 @@
       "first_entry_price": 22.35,
       "peak_gain_pct": 9.66,
       "close_date": "2026-12-17",
-      "close_price": 22.07,
-      "close_source": "live_quote",
-      "result_pct": -1.23
+      "close_price": 22.01,
+      "close_source": "snaptrade_fill_retro",
+      "result_pct": -1.52
     }
   ]
 }

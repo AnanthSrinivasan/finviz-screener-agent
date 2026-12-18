@@ -1,33 +1,4 @@
 {
-  "last_book_post_ts": "2026-12-17T21:27:29.887599Z",
-  "events_since_last": [
-    {
-      "kind": "auto_added",
-      "ticker": "SN",
-      "message": "\ud83d\udfe2 AUTO-DETECTED NEW POSITION: SN\n   50 shares @ $249.50 (from SnapTrade)\n   Auto-stop: $220.58 | T1: $286.92 | T2: $324.35\n   \u2139\ufe0f Update thesis/stop via workflow_dispatch if needed",
-      "ts": "2026-12-17T22:41:54.945632Z"
-    },
-    {
-      "kind": "stop_hit",
-      "ticker": "TNA",
-      "message": "\ud83d\udea8 STOP HIT: TNA @ $47.77 \u2014 exit immediately (stop $54.00)",
-      "current_price": 47.77,
-      "stop_price": 54.0,
-      "ts": "2026-12-17T22:41:54.945632Z"
-    },
-    {
-      "kind": "exit_atr",
-      "ticker": "TNA",
-      "message": "\ud83d\udd34 EXIT_ATR \u2014 TNA ATR mult -1.79, P&L $+427",
-      "alert_type": "EXIT_ATR",
-      "ts": "2026-12-17T22:41:54.945632Z"
-    },
-    {
-      "kind": "peel_warn",
-      "ticker": "SN",
-      "message": "\ud83d\udd35 PEEL WARN \u2014 SN ATR mult 3.43x",
-      "alert_type": "PEEL_WARN",
-      "ts": "2026-12-17T22:41:54.945632Z"
-    }
-  ]
+  "last_book_post_ts": "2026-12-18T18:09:31.743077Z",
+  "events_since_last": []
 }
