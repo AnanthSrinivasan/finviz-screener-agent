@@ -1,36 +1,35 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-19",
   "horizon_sessions": 20,
   "trailing_days": 90,
   "blocks": {
     "base_building": {
       "lifetime": {
-        "n_fires": 553,
-        "n_scored": 485,
-        "median_ret_5d": -1.03,
-        "median_ret_20d": -4.71,
-        "median_excess_20d": -3.89,
-        "win_rate_5d": 45.6,
-        "hit10_rate": 44.3,
+        "n_fires": 574,
+        "n_scored": 501,
+        "median_ret_5d": -1.08,
+        "median_ret_20d": -4.23,
+        "median_excess_20d": -3.35,
+        "win_rate_5d": 45.1,
+        "hit10_rate": 44.7,
         "worst": -51.37
       },
       "trailing_90d": {
-        "n_fires": 331,
-        "n_scored": 263,
-        "median_ret_5d": -3.13,
+        "n_fires": 328,
+        "n_scored": 255,
+        "median_ret_5d": -3.27,
         "median_ret_20d": -9.41,
-        "median_excess_20d": -6.67,
-        "win_rate_5d": 36.1,
-        "hit10_rate": 33.1,
+        "median_excess_20d": -6.56,
+        "win_rate_5d": 34.1,
+        "hit10_rate": 32.2,
         "worst": -51.37
       },
       "first_fire_date": "2026-07-17",
-      "last_fire_date": "2026-12-12",
-      "weeks_span": 21.1,
+      "last_fire_date": "2026-12-19",
+      "weeks_span": 22.1,
       "status": "OK",
       "newly_flagged": false,
       "fires_per_week": [
-        36,
         37,
         50,
         22,
@@ -41,37 +40,37 @@
         13,
         7,
         14,
-        29
+        29,
+        21
       ]
     },
     "big_movers": {
       "lifetime": {
-        "n_fires": 1080,
-        "n_scored": 869,
-        "median_ret_5d": -3.21,
-        "median_ret_20d": -9.83,
-        "median_excess_20d": -8.87,
-        "win_rate_5d": 38.7,
-        "hit10_rate": 51.8,
+        "n_fires": 1152,
+        "n_scored": 894,
+        "median_ret_5d": -3.2,
+        "median_ret_20d": -9.67,
+        "median_excess_20d": -8.67,
+        "win_rate_5d": 38.8,
+        "hit10_rate": 52.2,
         "worst": -99.62
       },
       "trailing_90d": {
-        "n_fires": 684,
-        "n_scored": 474,
-        "median_ret_5d": -3.29,
-        "median_ret_20d": -14.2,
-        "median_excess_20d": -11.34,
-        "win_rate_5d": 37.6,
-        "hit10_rate": 48.1,
+        "n_fires": 702,
+        "n_scored": 445,
+        "median_ret_5d": -3.68,
+        "median_ret_20d": -12.99,
+        "median_excess_20d": -9.84,
+        "win_rate_5d": 36.9,
+        "hit10_rate": 47.6,
         "worst": -99.62
       },
       "first_fire_date": "2026-07-17",
-      "last_fire_date": "2026-12-12",
-      "weeks_span": 21.1,
+      "last_fire_date": "2026-12-19",
+      "weeks_span": 22.1,
       "status": "OK",
       "newly_flagged": false,
       "fires_per_week": [
-        43,
         31,
         48,
         19,
@@ -82,28 +81,29 @@
         27,
         115,
         31,
-        27
+        27,
+        72
       ]
     },
     "ema21_pullback": {
       "lifetime": {
         "n_fires": 66,
-        "n_scored": 64,
-        "median_ret_5d": 0.41,
-        "median_ret_20d": -2.95,
+        "n_scored": 65,
+        "median_ret_5d": 0.29,
+        "median_ret_20d": -3.19,
         "median_excess_20d": -3.07,
-        "win_rate_5d": 53.1,
-        "hit10_rate": 39.1,
+        "win_rate_5d": 52.3,
+        "hit10_rate": 38.5,
         "worst": -43.5
       },
       "trailing_90d": {
-        "n_fires": 34,
+        "n_fires": 33,
         "n_scored": 32,
-        "median_ret_5d": 0.52,
-        "median_ret_20d": -11.18,
+        "median_ret_5d": 0.12,
+        "median_ret_20d": -11.57,
         "median_excess_20d": -4.88,
-        "win_rate_5d": 53.1,
-        "hit10_rate": 40.6,
+        "win_rate_5d": 50.0,
+        "hit10_rate": 37.5,
         "worst": -43.5
       },
       "first_fire_date": "2026-07-17",
@@ -112,7 +112,6 @@
       "status": "OK",
       "newly_flagged": false,
       "fires_per_week": [
-        5,
         3,
         3,
         1,
@@ -123,7 +122,8 @@
         0,
         0,
         0,
-        1
+        1,
+        0
       ]
     },
     "episodic_pivot": {
@@ -158,8 +158,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -169,34 +169,33 @@
     },
     "fresh_breakout": {
       "lifetime": {
-        "n_fires": 465,
-        "n_scored": 393,
-        "median_ret_5d": -0.43,
-        "median_ret_20d": -2.75,
-        "median_excess_20d": -1.45,
-        "win_rate_5d": 47.1,
-        "hit10_rate": 38.9,
+        "n_fires": 483,
+        "n_scored": 417,
+        "median_ret_5d": -0.63,
+        "median_ret_20d": -2.47,
+        "median_excess_20d": -1.24,
+        "win_rate_5d": 46.3,
+        "hit10_rate": 38.8,
         "worst": -46.75
       },
       "trailing_90d": {
-        "n_fires": 277,
-        "n_scored": 205,
-        "median_ret_5d": -0.48,
-        "median_ret_20d": -4.03,
-        "median_excess_20d": -1.24,
-        "win_rate_5d": 45.4,
-        "hit10_rate": 38.0,
+        "n_fires": 270,
+        "n_scored": 204,
+        "median_ret_5d": -0.69,
+        "median_ret_20d": -4.12,
+        "median_excess_20d": -0.78,
+        "win_rate_5d": 44.1,
+        "hit10_rate": 36.8,
         "worst": -46.75
       },
       "first_fire_date": "2026-07-17",
-      "last_fire_date": "2026-12-12",
-      "weeks_span": 21.1,
+      "last_fire_date": "2026-12-19",
+      "weeks_span": 22.1,
       "status": "OK",
       "newly_flagged": false,
       "fires_per_week": [
         25,
         25,
-        25,
         20,
         20,
         25,
@@ -205,37 +204,37 @@
         20,
         11,
         11,
-        20
+        20,
+        18
       ]
     },
     "hidden_growth": {
       "lifetime": {
-        "n_fires": 2196,
-        "n_scored": 1858,
-        "median_ret_5d": -1.1,
-        "median_ret_20d": -3.25,
-        "median_excess_20d": -2.02,
-        "win_rate_5d": 42.8,
-        "hit10_rate": 39.9,
+        "n_fires": 2278,
+        "n_scored": 1970,
+        "median_ret_5d": -1.15,
+        "median_ret_20d": -2.92,
+        "median_excess_20d": -1.6,
+        "win_rate_5d": 42.3,
+        "hit10_rate": 40.2,
         "worst": -87.28
       },
       "trailing_90d": {
-        "n_fires": 1347,
-        "n_scored": 1009,
-        "median_ret_5d": -0.83,
-        "median_ret_20d": -3.49,
-        "median_excess_20d": -1.15,
-        "win_rate_5d": 43.9,
-        "hit10_rate": 41.6,
+        "n_fires": 1326,
+        "n_scored": 1018,
+        "median_ret_5d": -1.16,
+        "median_ret_20d": -3.23,
+        "median_excess_20d": 0.18,
+        "win_rate_5d": 41.9,
+        "hit10_rate": 41.0,
         "worst": -87.28
       },
       "first_fire_date": "2026-07-17",
-      "last_fire_date": "2026-12-12",
-      "weeks_span": 21.1,
+      "last_fire_date": "2026-12-19",
+      "weeks_span": 22.1,
       "status": "OK",
       "newly_flagged": false,
       "fires_per_week": [
-        125,
         122,
         134,
         77,
@@ -246,37 +245,37 @@
         77,
         55,
         61,
-        87
+        87,
+        82
       ]
     },
     "htf_base_reclaim": {
       "lifetime": {
-        "n_fires": 44,
-        "n_scored": 34,
-        "median_ret_5d": 0.77,
-        "median_ret_20d": 3.17,
-        "median_excess_20d": 5.0,
-        "win_rate_5d": 52.9,
-        "hit10_rate": 70.6,
+        "n_fires": 46,
+        "n_scored": 36,
+        "median_ret_5d": 0.82,
+        "median_ret_20d": 2.6,
+        "median_excess_20d": 4.27,
+        "win_rate_5d": 55.6,
+        "hit10_rate": 72.2,
         "worst": -59.67
       },
       "trailing_90d": {
-        "n_fires": 38,
-        "n_scored": 28,
-        "median_ret_5d": 1.22,
-        "median_ret_20d": 4.05,
-        "median_excess_20d": 5.6,
-        "win_rate_5d": 57.1,
-        "hit10_rate": 71.4,
+        "n_fires": 35,
+        "n_scored": 25,
+        "median_ret_5d": 0.41,
+        "median_ret_20d": -0.61,
+        "median_excess_20d": 3.67,
+        "win_rate_5d": 52.0,
+        "hit10_rate": 72.0,
         "worst": -59.67
       },
       "first_fire_date": "2026-07-30",
-      "last_fire_date": "2026-12-10",
-      "weeks_span": 19.0,
+      "last_fire_date": "2026-12-19",
+      "weeks_span": 20.3,
       "status": "OK",
       "newly_flagged": false,
       "fires_per_week": [
-        5,
         1,
         5,
         3,
@@ -287,7 +286,8 @@
         2,
         1,
         3,
-        3
+        3,
+        2
       ]
     },
     "power_play": {
@@ -302,13 +302,13 @@
         "worst": -40.86
       },
       "trailing_90d": {
-        "n_fires": 20,
-        "n_scored": 20,
-        "median_ret_5d": 2.17,
-        "median_ret_20d": -21.64,
-        "median_excess_20d": -16.02,
-        "win_rate_5d": 65.0,
-        "hit10_rate": 60.0,
+        "n_fires": 19,
+        "n_scored": 19,
+        "median_ret_5d": 2.84,
+        "median_ret_20d": -22.01,
+        "median_excess_20d": -16.07,
+        "win_rate_5d": 63.2,
+        "hit10_rate": 57.9,
         "worst": -40.86
       },
       "first_fire_date": "2026-07-21",
@@ -317,7 +317,6 @@
       "status": "OK",
       "newly_flagged": false,
       "fires_per_week": [
-        0,
         2,
         4,
         4,
@@ -328,37 +327,37 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     "ready_to_enter": {
       "lifetime": {
-        "n_fires": 828,
-        "n_scored": 682,
-        "median_ret_5d": -1.0,
-        "median_ret_20d": -4.43,
-        "median_excess_20d": -3.73,
-        "win_rate_5d": 44.0,
-        "hit10_rate": 35.5,
+        "n_fires": 855,
+        "n_scored": 732,
+        "median_ret_5d": -1.13,
+        "median_ret_20d": -3.96,
+        "median_excess_20d": -3.24,
+        "win_rate_5d": 43.3,
+        "hit10_rate": 35.9,
         "worst": -47.04
       },
       "trailing_90d": {
-        "n_fires": 528,
-        "n_scored": 382,
-        "median_ret_5d": -1.03,
-        "median_ret_20d": -7.54,
+        "n_fires": 519,
+        "n_scored": 396,
+        "median_ret_5d": -1.0,
+        "median_ret_20d": -7.88,
         "median_excess_20d": -6.08,
-        "win_rate_5d": 42.1,
-        "hit10_rate": 33.0,
+        "win_rate_5d": 42.9,
+        "hit10_rate": 33.6,
         "worst": -47.04
       },
       "first_fire_date": "2026-07-17",
-      "last_fire_date": "2026-12-12",
-      "weeks_span": 21.1,
+      "last_fire_date": "2026-12-19",
+      "weeks_span": 22.1,
       "status": "OK",
       "newly_flagged": false,
       "fires_per_week": [
-        50,
         50,
         50,
         40,
@@ -369,7 +368,8 @@
         33,
         20,
         34,
-        39
+        39,
+        27
       ]
     },
     "recovery_leader": {
@@ -384,14 +384,14 @@
         "worst": -39.11
       },
       "trailing_90d": {
-        "n_fires": 1,
-        "n_scored": 1,
-        "median_ret_5d": 3.1,
-        "median_ret_20d": -18.93,
-        "median_excess_20d": -19.16,
-        "win_rate_5d": 100.0,
-        "hit10_rate": 100.0,
-        "worst": -18.93
+        "n_fires": 0,
+        "n_scored": 0,
+        "median_ret_5d": null,
+        "median_ret_20d": null,
+        "median_excess_20d": null,
+        "win_rate_5d": null,
+        "hit10_rate": null,
+        "worst": null
       },
       "first_fire_date": "2026-08-12",
       "last_fire_date": "2026-09-19",
@@ -415,7 +415,7 @@
     },
     "rotation_catalyst": {
       "lifetime": {
-        "n_fires": 172,
+        "n_fires": 175,
         "n_scored": 164,
         "median_ret_5d": 0.18,
         "median_ret_20d": -4.12,
@@ -425,22 +425,21 @@
         "worst": -51.37
       },
       "trailing_90d": {
-        "n_fires": 118,
-        "n_scored": 110,
-        "median_ret_5d": -0.0,
-        "median_ret_20d": -5.43,
-        "median_excess_20d": -3.75,
-        "win_rate_5d": 50.0,
-        "hit10_rate": 31.8,
+        "n_fires": 100,
+        "n_scored": 89,
+        "median_ret_5d": -0.22,
+        "median_ret_20d": -6.48,
+        "median_excess_20d": -4.54,
+        "win_rate_5d": 48.3,
+        "hit10_rate": 28.1,
         "worst": -51.37
       },
       "first_fire_date": "2026-07-17",
-      "last_fire_date": "2026-12-12",
-      "weeks_span": 21.1,
+      "last_fire_date": "2026-12-18",
+      "weeks_span": 22.0,
       "status": "OK",
       "newly_flagged": false,
       "fires_per_week": [
-        13,
         13,
         11,
         16,
@@ -451,37 +450,37 @@
         1,
         1,
         1,
-        5
+        5,
+        3
       ]
     },
     "rs_leader": {
       "lifetime": {
-        "n_fires": 483,
-        "n_scored": 405,
-        "median_ret_5d": -1.04,
-        "median_ret_20d": -3.04,
-        "median_excess_20d": -2.43,
-        "win_rate_5d": 42.0,
-        "hit10_rate": 39.3,
+        "n_fires": 508,
+        "n_scored": 420,
+        "median_ret_5d": -1.05,
+        "median_ret_20d": -2.65,
+        "median_excess_20d": -2.09,
+        "win_rate_5d": 42.1,
+        "hit10_rate": 39.5,
         "worst": -51.92
       },
       "trailing_90d": {
-        "n_fires": 281,
-        "n_scored": 203,
-        "median_ret_5d": -0.34,
-        "median_ret_20d": -2.79,
-        "median_excess_20d": -0.94,
-        "win_rate_5d": 47.8,
-        "hit10_rate": 39.4,
+        "n_fires": 285,
+        "n_scored": 197,
+        "median_ret_5d": -0.5,
+        "median_ret_20d": -3.22,
+        "median_excess_20d": 0.62,
+        "win_rate_5d": 46.7,
+        "hit10_rate": 38.1,
         "worst": -51.92
       },
       "first_fire_date": "2026-07-17",
-      "last_fire_date": "2026-12-12",
-      "weeks_span": 21.1,
+      "last_fire_date": "2026-12-18",
+      "weeks_span": 22.0,
       "status": "OK",
       "newly_flagged": false,
       "fires_per_week": [
-        25,
         10,
         22,
         23,
@@ -492,12 +491,13 @@
         9,
         22,
         22,
-        14
+        14,
+        25
       ]
     },
     "stage_transition": {
       "lifetime": {
-        "n_fires": 97,
+        "n_fires": 99,
         "n_scored": 79,
         "median_ret_5d": 0.82,
         "median_ret_20d": -2.43,
@@ -507,22 +507,21 @@
         "worst": -49.29
       },
       "trailing_90d": {
-        "n_fires": 73,
-        "n_scored": 55,
-        "median_ret_5d": 1.53,
-        "median_ret_20d": -2.19,
-        "median_excess_20d": 0.28,
-        "win_rate_5d": 63.6,
-        "hit10_rate": 32.7,
+        "n_fires": 70,
+        "n_scored": 50,
+        "median_ret_5d": 1.18,
+        "median_ret_20d": -3.45,
+        "median_excess_20d": 1.09,
+        "win_rate_5d": 62.0,
+        "hit10_rate": 26.0,
         "worst": -49.29
       },
       "first_fire_date": "2026-07-17",
-      "last_fire_date": "2026-12-12",
-      "weeks_span": 21.1,
+      "last_fire_date": "2026-12-19",
+      "weeks_span": 22.1,
       "status": "OK",
       "newly_flagged": false,
       "fires_per_week": [
-        9,
         5,
         4,
         15,
@@ -533,7 +532,8 @@
         0,
         0,
         5,
-        12
+        12,
+        2
       ]
     }
   }
